@@ -1,0 +1,11 @@
+world/New()
+ ..()
+ Repopulate()
+ Age()
+ AutoExp()
+ AFKcheck()
+
+world/proc/Repopulate()
+ world.Repop()
+ spawn(725)
+ world.Repopulate()

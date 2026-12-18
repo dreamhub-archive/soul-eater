@@ -1,0 +1,1448 @@
+"aa" = (/turf/sand,/area)
+"ab" = (/turf/Shibusen/path,/area)
+"ac" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"ad" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"ae" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"af" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"ag" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"ah" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"ai" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"aj" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"ak" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"al" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,7"; icon_state = "9,7"},/area)
+"am" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,7"; icon_state = "10,7"},/area)
+"an" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,7"; icon_state = "11,7"},/area)
+"ao" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"ap" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"aq" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"ar" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"as" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"at" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"au" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"av" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"aw" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"ax" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,6"; icon_state = "9,6"},/area)
+"ay" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,6"; icon_state = "10,6"},/area)
+"az" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,6"; icon_state = "11,6"},/area)
+"aA" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"aB" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"aC" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"aD" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"aE" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"aF" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"aG" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"aH" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"aI" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"aJ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,5"; icon_state = "9,5"},/area)
+"aK" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,5"; icon_state = "10,5"},/area)
+"aL" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,5"; icon_state = "11,5"},/area)
+"aM" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"aN" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"aO" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"aP" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"aQ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"aR" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"aS" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"aT" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"aU" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"aV" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,4"; icon_state = "9,4"},/area)
+"aW" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,4"; icon_state = "10,4"},/area)
+"aX" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,4"; icon_state = "11,4"},/area)
+"aY" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"aZ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"ba" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"bb" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"bc" = (/turf/Shibusen/Shibusen{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"bd" = (/turf/Shibusen/Shibusen{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"be" = (/turf/Shibusen/Shibusen{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"bf" = (/turf/Shibusen/Shibusen{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"bg" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"bh" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,3"; icon_state = "9,3"},/area)
+"bi" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,3"; icon_state = "10,3"},/area)
+"bj" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,3"; icon_state = "11,3"},/area)
+"bk" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"bl" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"bm" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"bn" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"bo" = (/turf/Shibusen/Shibusen{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"bp" = (/turf/Shibusen/Shibusen{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"bq" = (/turf/Shibusen/Shibusen{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"br" = (/turf/Shibusen/Shibusen{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"bs" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"bt" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,2"; icon_state = "9,2"},/area)
+"bu" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,2"; icon_state = "10,2"},/area)
+"bv" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,2"; icon_state = "11,2"},/area)
+"bw" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"bx" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,1"; icon_state = "1,1"},/turf/Dense,/area)
+"by" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,1"; icon_state = "2,1"},/turf/Dense,/area)
+"bz" = (/turf/Shibusen/Shibusen{tag = "icon-3,1"; icon_state = "3,1"},/turf/Dense,/area)
+"bA" = (/turf/Shibusen/Shibusen{tag = "icon-4,1"; icon_state = "4,1"},/turf/Dense,/area)
+"bB" = (/turf/Shibusen/Shibusen{tag = "icon-5,1"; icon_state = "5,1"},/turf/Dense,/area)
+"bC" = (/turf/Shibusen/Shibusen{tag = "icon-6,1"; icon_state = "6,1"},/turf/Dense,/area)
+"bD" = (/turf/Shibusen/Shibusen{tag = "icon-7,1"; icon_state = "7,1"},/turf/Dense,/area)
+"bE" = (/turf/Shibusen/Shibusen{tag = "icon-8,1"; icon_state = "8,1"},/turf/Dense,/area)
+"bF" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,1"; icon_state = "9,1"},/turf/Dense,/area)
+"bG" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,1"; icon_state = "10,1"},/turf/Dense,/area)
+"bH" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,1"; icon_state = "11,1"},/area)
+"bI" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"bJ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"bK" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"bL" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"bM" = (/turf/Shibusen/Shibusen{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"bN" = (/turf/Shibusen/Shibusen{tag = "icon-5,0"; icon_state = "5,0"},/turf/teleports/teletoshibusen,/area)
+"bO" = (/turf/Shibusen/Shibusen{tag = "icon-6,0"; icon_state = "6,0"},/turf/teleports/teletoshibusen,/area)
+"bP" = (/turf/Shibusen/Shibusen{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"bQ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,0"; icon_state = "8,0"},/turf/Dense,/area)
+"bR" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,0"; icon_state = "9,0"},/turf/Dense,/area)
+"bS" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,0"; icon_state = "10,0"},/turf/Dense,/area)
+"bT" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,0"; icon_state = "11,0"},/area)
+"bU" = (/turf/Shibusen/cliff,/area)
+"bV" = (/turf/Shibusen/Stairs2,/area)
+"bW" = (/turf/Shibusen/Stairs1,/area)
+"bX" = (/turf/Shibusen/path2,/area)
+"bY" = (/turf/Shibusen/path2,/turf/Graveyard/Fence_1,/turf/Graveyard/Fence_2,/area)
+"bZ" = (/turf/Shibusen/path2,/turf/Graveyard/Fence_1,/area)
+"ca" = (/turf/Shibusen/path2,/turf/Graveyard/Fence_1,/turf/Graveyard/Fence_3,/area)
+"cb" = (/turf/Shibusen/Side_Walk6,/area)
+"cc" = (/turf/Graveyard/Ground,/turf/Graveyard/Fence_2,/area)
+"cd" = (/turf/Graveyard/Ground,/area)
+"ce" = (/turf/Graveyard/Ground,/turf/Graveyard/Grave_2,/area)
+"cf" = (/turf/Graveyard/Ground,/turf/Graveyard/Grave_3,/area)
+"cg" = (/turf/Graveyard/Ground,/turf/Graveyard/Grave_1,/area)
+"ch" = (/turf/Graveyard/Ground,/turf/Graveyard/Fence_3,/area)
+"ci" = (/turf/Shibusen/Side_Walk2,/area)
+"cj" = (/turf/Shibusen/Side_Walk3,/area)
+"ck" = (/turf/Shibusen/Side_Walk5,/area)
+"cl" = (/turf/Graveyard/Ground,/turf/Graveyard/Grave_Dirt,/area)
+"cm" = (/turf/Graveyard/Ground,/mob/souless/Sid,/turf/Graveyard/Grave_Dirt,/area)
+"cn" = (/turf/Shibusen/Side_Walk1,/area)
+"co" = (/turf/Shibusen/Side_Walk4,/area)
+"cp" = (/turf/Graveyard/Ground,/turf/Graveyard/Fence_1,/area)
+"cq" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"cr" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"cs" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"ct" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"cu" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"cv" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"cw" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"cx" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"cy" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"cz" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"cA" = (/turf/Shibusen/House{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"cB" = (/turf/Shibusen/House{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"cC" = (/turf/Shibusen/House{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"cD" = (/turf/Shibusen/House{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"cE" = (/turf/Shibusen/House{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"cF" = (/turf/Shibusen/House{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"cG" = (/turf/Shibusen/House{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"cH" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"cI" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"cJ" = (/turf/Shibusen/House{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"cK" = (/turf/Shibusen/House{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"cL" = (/turf/Shibusen/House{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"cM" = (/turf/Shibusen/House{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"cN" = (/turf/Shibusen/House{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"cO" = (/turf/Shibusen/House{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"cP" = (/turf/Shibusen/House{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"cQ" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"cR" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"cS" = (/turf/Shibusen/House{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"cT" = (/turf/Shibusen/House{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"cU" = (/turf/Shibusen/House{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"cV" = (/turf/Shibusen/House{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"cW" = (/turf/Shibusen/House{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"cX" = (/turf/Shibusen/House{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"cY" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"cZ" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"da" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"db" = (/turf/Shibusen/House{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"dc" = (/turf/Shibusen/House{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"dd" = (/turf/Shibusen/House{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"de" = (/turf/Shibusen/House{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"df" = (/turf/Shibusen/House{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"dg" = (/turf/Shibusen/House{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"dh" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"di" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"dj" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"dk" = (/turf/Shibusen/House{tag = "icon-1,1"; icon_state = "1,1"},/area)
+"dl" = (/turf/Shibusen/House{tag = "icon-2,1"; icon_state = "2,1"},/area)
+"dm" = (/turf/Shibusen/House{tag = "icon-3,1"; icon_state = "3,1"},/area)
+"dn" = (/turf/Shibusen/House{tag = "icon-4,1"; icon_state = "4,1"},/area)
+"do" = (/turf/Shibusen/House{tag = "icon-5,1"; icon_state = "5,1"},/area)
+"dp" = (/turf/Shibusen/House{tag = "icon-6,1"; icon_state = "6,1"},/area)
+"dq" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,1"; icon_state = "7,1"},/area)
+"dr" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,1"; icon_state = "8,1"},/area)
+"ds" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"dt" = (/turf/Shibusen/House{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"du" = (/turf/Shibusen/House{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"dv" = (/turf/Shibusen/House{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"dw" = (/turf/Shibusen/House{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"dx" = (/turf/Shibusen/House{tag = "icon-5,0"; icon_state = "5,0"},/turf/Dense,/area)
+"dy" = (/turf/Shibusen/House{tag = "icon-6,0"; icon_state = "6,0"},/turf/Dense,/area)
+"dz" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"dA" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,0"; icon_state = "8,0"},/area)
+"dB" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"dC" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"dD" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"dE" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"dF" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"dG" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"dH" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"dI" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"dJ" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"dK" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"dL" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"dM" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"dN" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"dO" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"dP" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"dQ" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"dR" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"dS" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"dT" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-9,7"; icon_state = "9,7"},/area)
+"dU" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,7"; icon_state = "10,7"},/area)
+"dV" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,7"; icon_state = "0,7"},/turf/Shibusen/Blair{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"dW" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-1,7"; icon_state = "1,7"},/turf/Shibusen/Blair{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"dX" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-2,7"; icon_state = "2,7"},/turf/Shibusen/Blair{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"dY" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-3,7"; icon_state = "3,7"},/turf/Shibusen/Blair{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"dZ" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-4,7"; icon_state = "4,7"},/turf/Shibusen/Blair{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"ea" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-5,7"; icon_state = "5,7"},/turf/Shibusen/Blair{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"eb" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-6,7"; icon_state = "6,7"},/turf/Shibusen/Blair{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"ec" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,7"; icon_state = "7,7"},/turf/Shibusen/Blair{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"ed" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,7"; icon_state = "8,7"},/turf/Shibusen/Blair{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"ee" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"ef" = (/turf/Shibusen/Hospital{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"eg" = (/turf/Shibusen/Hospital{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"eh" = (/turf/Shibusen/Hospital{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"ei" = (/turf/Shibusen/Hospital{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"ej" = (/turf/Shibusen/Hospital{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"ek" = (/turf/Shibusen/Hospital{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"el" = (/turf/Shibusen/Hospital{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"em" = (/turf/Shibusen/Hospital{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"en" = (/turf/Shibusen/Hospital{tag = "icon-9,6"; icon_state = "9,6"},/area)
+"eo" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,6"; icon_state = "10,6"},/area)
+"ep" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"eq" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"er" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"es" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"et" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"eu" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"ev" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"ew" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"ex" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"ey" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"ez" = (/turf/Shibusen/Hospital{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"eA" = (/turf/Shibusen/Hospital{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"eB" = (/turf/Shibusen/Hospital{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"eC" = (/turf/Shibusen/Hospital{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"eD" = (/turf/Shibusen/Hospital{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"eE" = (/turf/Shibusen/Hospital{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"eF" = (/turf/Shibusen/Hospital{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"eG" = (/turf/Shibusen/Hospital{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"eH" = (/turf/Shibusen/Hospital{tag = "icon-9,5"; icon_state = "9,5"},/area)
+"eI" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,5"; icon_state = "10,5"},/area)
+"eJ" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"eK" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"eL" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"eM" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"eN" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"eO" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"eP" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"eQ" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"eR" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"eS" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"eT" = (/turf/Shibusen/Hospital{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"eU" = (/turf/Shibusen/Hospital{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"eV" = (/turf/Shibusen/Hospital{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"eW" = (/turf/Shibusen/Hospital{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"eX" = (/turf/Shibusen/Hospital{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"eY" = (/turf/Shibusen/Hospital{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"eZ" = (/turf/Shibusen/Hospital{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"fa" = (/turf/Shibusen/Hospital{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"fb" = (/turf/Shibusen/Hospital{tag = "icon-9,4"; icon_state = "9,4"},/area)
+"fc" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,4"; icon_state = "10,4"},/area)
+"fd" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"fe" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"ff" = (/turf/Shibusen/Blair{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"fg" = (/turf/Shibusen/Blair{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"fh" = (/turf/Shibusen/Blair{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"fi" = (/turf/Shibusen/Blair{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"fj" = (/turf/Shibusen/Blair{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"fk" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"fl" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"fm" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"fn" = (/turf/Shibusen/Hospital{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"fo" = (/turf/Shibusen/Hospital{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"fp" = (/turf/Shibusen/Hospital{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"fq" = (/turf/Shibusen/Hospital{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"fr" = (/turf/Shibusen/Hospital{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"fs" = (/turf/Shibusen/Hospital{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"ft" = (/turf/Shibusen/Hospital{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"fu" = (/turf/Shibusen/Hospital{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"fv" = (/turf/Shibusen/Hospital{tag = "icon-9,3"; icon_state = "9,3"},/area)
+"fw" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,3"; icon_state = "10,3"},/area)
+"fx" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"fy" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"fz" = (/turf/Shibusen/Blair{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"fA" = (/turf/Shibusen/Blair{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"fB" = (/turf/Shibusen/Blair{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"fC" = (/turf/Shibusen/Blair{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"fD" = (/turf/Shibusen/Blair{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"fE" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"fF" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"fG" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"fH" = (/turf/Shibusen/Hospital{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"fI" = (/turf/Shibusen/Hospital{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"fJ" = (/turf/Shibusen/Hospital{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"fK" = (/turf/Shibusen/Hospital{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"fL" = (/turf/Shibusen/Hospital{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"fM" = (/turf/Shibusen/Hospital{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"fN" = (/turf/Shibusen/Hospital{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"fO" = (/turf/Shibusen/Hospital{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"fP" = (/turf/Shibusen/Hospital{tag = "icon-9,2"; icon_state = "9,2"},/area)
+"fQ" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,2"; icon_state = "10,2"},/area)
+"fR" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"fS" = (/turf/Shibusen/Blair{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"fT" = (/turf/Shibusen/Blair{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"fU" = (/turf/Shibusen/Blair{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"fV" = (/turf/Shibusen/Blair{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"fW" = (/turf/Shibusen/Blair{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"fX" = (/turf/Shibusen/Blair{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"fY" = (/turf/Shibusen/Blair{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"fZ" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,2"; icon_state = "8,2"},/turf/Shibusen/Blair{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"ga" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"gb" = (/turf/Shibusen/Hospital{tag = "icon-1,1"; icon_state = "1,1"},/area)
+"gc" = (/turf/Shibusen/Hospital{tag = "icon-2,1"; icon_state = "2,1"},/area)
+"gd" = (/turf/Shibusen/Hospital{tag = "icon-3,1"; icon_state = "3,1"},/area)
+"ge" = (/turf/Shibusen/Hospital{tag = "icon-4,1"; icon_state = "4,1"},/area)
+"gf" = (/turf/Shibusen/Hospital{tag = "icon-5,1"; icon_state = "5,1"},/area)
+"gg" = (/turf/Shibusen/Hospital{tag = "icon-6,1"; icon_state = "6,1"},/area)
+"gh" = (/turf/Shibusen/Hospital{tag = "icon-7,1"; icon_state = "7,1"},/area)
+"gi" = (/turf/Shibusen/Hospital{tag = "icon-8,1"; icon_state = "8,1"},/area)
+"gj" = (/turf/Shibusen/Hospital{tag = "icon-9,1"; icon_state = "9,1"},/area)
+"gk" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,1"; icon_state = "10,1"},/area)
+"gl" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"gm" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,1"; icon_state = "1,1"},/area)
+"gn" = (/turf/Shibusen/Blair{tag = "icon-2,1"; icon_state = "2,1"},/area)
+"go" = (/turf/Shibusen/Blair{tag = "icon-3,1"; icon_state = "3,1"},/area)
+"gp" = (/turf/Shibusen/Blair{tag = "icon-4,1"; icon_state = "4,1"},/area)
+"gq" = (/turf/Shibusen/Blair{tag = "icon-5,1"; icon_state = "5,1"},/area)
+"gr" = (/turf/Shibusen/Blair{tag = "icon-6,1"; icon_state = "6,1"},/area)
+"gs" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,1"; icon_state = "7,1"},/area)
+"gt" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,1"; icon_state = "8,1"},/turf/Shibusen/Blair{tag = "icon-8,1"; icon_state = "8,1"},/area)
+"gu" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"gv" = (/turf/Shibusen/Hospital{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"gw" = (/turf/Shibusen/Hospital{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"gx" = (/turf/Shibusen/Hospital{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"gy" = (/turf/Shibusen/Hospital{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"gz" = (/turf/Shibusen/Hospital{tag = "icon-5,0"; icon_state = "5,0"},/turf/teleports/teletohospital,/area)
+"gA" = (/turf/Shibusen/Hospital{tag = "icon-6,0"; icon_state = "6,0"},/turf/Dense,/area)
+"gB" = (/turf/Shibusen/Hospital{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"gC" = (/turf/Shibusen/Hospital{tag = "icon-8,0"; icon_state = "8,0"},/turf/Dense,/area)
+"gD" = (/turf/Shibusen/Hospital{tag = "icon-9,0"; icon_state = "9,0"},/turf/Dense,/area)
+"gE" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,0"; icon_state = "10,0"},/area)
+"gF" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"gG" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-1,0"; icon_state = "1,0"},/area)
+"gH" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-2,0"; icon_state = "2,0"},/area)
+"gI" = (/turf/Shibusen/Blair{tag = "icon-3,0"; icon_state = "3,0"},/area)
+"gJ" = (/turf/Shibusen/Blair{tag = "icon-4,0"; icon_state = "4,0"},/area)
+"gK" = (/turf/Shibusen/Blair{tag = "icon-5,0"; icon_state = "5,0"},/area)
+"gL" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-6,0"; icon_state = "6,0"},/area)
+"gM" = (/turf/Shibusen/path2,/turf/Shibusen/Blair{tag = "icon-7,0"; icon_state = "7,0"},/area)
+"gN" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,0"; icon_state = "8,0"},/turf/Shibusen/Blair{tag = "icon-8,0"; icon_state = "8,0"},/area)
+"gO" = (/mob/souless/Blair,/turf/Shibusen/path,/area)
+"gP" = (/mob/Stein,/turf/Shibusen/path2,/area)
+"gQ" = (/turf/Shibusen/path2,/turf/teleports/teletooutskirt1,/area)
+"gR" = (/turf/Shibusen/Side_Walk6,/turf/teleports/teletooutskirt1,/area)
+"gS" = (/turf/Shibusen/path,/turf/teleports/teletooutskirt1,/area)
+"gT" = (/turf,/area)
+"gU" = (/turf/Shibusen/wall3,/turf/Shibusen/wall1,/area)
+"gV" = (/turf/Shibusen/wall3,/area)
+"gW" = (/turf/Shibusen/wall3,/turf/Shibusen/wall2,/area)
+"gX" = (/turf/Shibusen/floor,/turf/Shibusen/wall1,/area)
+"gY" = (/turf/Shibusen/floor,/area)
+"gZ" = (/turf/Shibusen/floor,/turf/Shibusen/wall2,/area)
+"ha" = (/mob/shinigami1{tag = "icon-0,2"; icon_state = "0,2"},/turf/Shibusen/floor,/area)
+"hb" = (/mob/shinigami1{tag = "icon-1,2"; icon_state = "1,2"},/turf/Shibusen/floor,/area)
+"hc" = (/mob/shinigami1{tag = "icon-0,1"; icon_state = "0,1"},/turf/Shibusen/floor,/area)
+"hd" = (/mob/shinigami1{tag = "icon-1,1"; icon_state = "1,1"},/turf/Shibusen/floor,/area)
+"he" = (/mob/shinigami1{tag = "icon-0,0"; icon_state = "0,0"},/turf/Shibusen/floor,/area)
+"hf" = (/mob/shinigami1{tag = "icon-1,0"; icon_state = "1,0"},/turf/Shibusen/floor,/area)
+"hg" = (/turf/Shibusen/Stairs2,/turf/Shibusen/wall1,/area)
+"hh" = (/turf/Shibusen/Stairs2,/turf/Shibusen/wall2,/area)
+"hi" = (/mob/Clothing_Seller,/turf/Shibusen/floor,/area)
+"hj" = (/mob/Barber,/turf/Shibusen/floor,/area)
+"hk" = (/turf/teleports/telefromhospital,/area)
+"hl" = (/turf/teleports/telefromshibusen,/area)
+"hm" = (/turf/login_stuff/login_click,/area)
+"hn" = (/turf/login_stuff/login_screen1{tag = "icon-0,17"; icon_state = "0,17"},/turf/login_stuff/login_click,/area)
+"ho" = (/turf/login_stuff/login_screen1{tag = "icon-1,17"; icon_state = "1,17"},/turf/login_stuff/login_click,/area)
+"hp" = (/turf/login_stuff/login_screen1{tag = "icon-2,17"; icon_state = "2,17"},/turf/login_stuff/login_click,/area)
+"hq" = (/turf/login_stuff/login_screen1{tag = "icon-3,17"; icon_state = "3,17"},/turf/login_stuff/login_click,/area)
+"hr" = (/turf/login_stuff/login_screen1{tag = "icon-4,17"; icon_state = "4,17"},/turf/login_stuff/login_click,/area)
+"hs" = (/turf/login_stuff/login_screen1{tag = "icon-5,17"; icon_state = "5,17"},/turf/login_stuff/login_click,/area)
+"ht" = (/turf/login_stuff/login_screen1{tag = "icon-6,17"; icon_state = "6,17"},/turf/login_stuff/login_click,/area)
+"hu" = (/turf/login_stuff/login_screen1{tag = "icon-7,17"; icon_state = "7,17"},/turf/login_stuff/login_click,/area)
+"hv" = (/turf/login_stuff/login_screen1{tag = "icon-8,17"; icon_state = "8,17"},/turf/login_stuff/login_click,/area)
+"hw" = (/turf/login_stuff/login_screen1{tag = "icon-9,17"; icon_state = "9,17"},/turf/login_stuff/login_click,/area)
+"hx" = (/turf/login_stuff/login_screen1{tag = "icon-10,17"; icon_state = "10,17"},/turf/login_stuff/login_click,/area)
+"hy" = (/turf/login_stuff/login_screen1{tag = "icon-11,17"; icon_state = "11,17"},/turf/login_stuff/login_click,/area)
+"hz" = (/turf/login_stuff/login_screen1{tag = "icon-12,17"; icon_state = "12,17"},/turf/login_stuff/login_click,/area)
+"hA" = (/turf/login_stuff/login_screen1{tag = "icon-13,17"; icon_state = "13,17"},/turf/login_stuff/login_click,/area)
+"hB" = (/turf/login_stuff/login_screen1{tag = "icon-14,17"; icon_state = "14,17"},/turf/login_stuff/login_click,/area)
+"hC" = (/turf/login_stuff/login_screen1{tag = "icon-15,17"; icon_state = "15,17"},/turf/login_stuff/login_click,/area)
+"hD" = (/turf/login_stuff/login_screen1{tag = "icon-16,17"; icon_state = "16,17"},/turf/login_stuff/login_click,/area)
+"hE" = (/turf/login_stuff/login_screen1{tag = "icon-17,17"; icon_state = "17,17"},/turf/login_stuff/login_click,/area)
+"hF" = (/turf/login_stuff/login_screen1{tag = "icon-0,16"; icon_state = "0,16"},/turf/login_stuff/login_click,/area)
+"hG" = (/turf/login_stuff/login_screen1{tag = "icon-1,16"; icon_state = "1,16"},/turf/login_stuff/login_click,/area)
+"hH" = (/turf/login_stuff/login_screen1{tag = "icon-2,16"; icon_state = "2,16"},/turf/login_stuff/login_click,/area)
+"hI" = (/turf/login_stuff/login_screen1{tag = "icon-3,16"; icon_state = "3,16"},/turf/login_stuff/login_click,/area)
+"hJ" = (/turf/login_stuff/login_screen1{tag = "icon-4,16"; icon_state = "4,16"},/turf/login_stuff/login_click,/area)
+"hK" = (/turf/login_stuff/login_screen1{tag = "icon-5,16"; icon_state = "5,16"},/turf/login_stuff/login_click,/area)
+"hL" = (/turf/login_stuff/login_screen1{tag = "icon-6,16"; icon_state = "6,16"},/turf/login_stuff/login_click,/area)
+"hM" = (/turf/login_stuff/login_screen1{tag = "icon-7,16"; icon_state = "7,16"},/turf/login_stuff/login_click,/area)
+"hN" = (/turf/login_stuff/login_screen1{tag = "icon-8,16"; icon_state = "8,16"},/turf/login_stuff/login_click,/area)
+"hO" = (/turf/login_stuff/login_screen1{tag = "icon-9,16"; icon_state = "9,16"},/turf/login_stuff/login_click,/area)
+"hP" = (/turf/login_stuff/login_screen1{tag = "icon-10,16"; icon_state = "10,16"},/turf/login_stuff/login_click,/area)
+"hQ" = (/turf/login_stuff/login_screen1{tag = "icon-11,16"; icon_state = "11,16"},/turf/login_stuff/login_click,/area)
+"hR" = (/turf/login_stuff/login_screen1{tag = "icon-12,16"; icon_state = "12,16"},/turf/login_stuff/login_click,/area)
+"hS" = (/turf/login_stuff/login_screen1{tag = "icon-13,16"; icon_state = "13,16"},/turf/login_stuff/login_click,/area)
+"hT" = (/turf/login_stuff/login_screen1{tag = "icon-14,16"; icon_state = "14,16"},/turf/login_stuff/login_click,/area)
+"hU" = (/turf/login_stuff/login_screen1{tag = "icon-15,16"; icon_state = "15,16"},/turf/login_stuff/login_click,/area)
+"hV" = (/turf/login_stuff/login_screen1{tag = "icon-16,16"; icon_state = "16,16"},/turf/login_stuff/login_click,/area)
+"hW" = (/turf/login_stuff/login_screen1{tag = "icon-17,16"; icon_state = "17,16"},/turf/login_stuff/login_click,/area)
+"hX" = (/turf/login_stuff/login_screen1{tag = "icon-0,15"; icon_state = "0,15"},/turf/login_stuff/login_click,/area)
+"hY" = (/turf/login_stuff/login_screen1{tag = "icon-1,15"; icon_state = "1,15"},/turf/login_stuff/login_click,/area)
+"hZ" = (/turf/login_stuff/login_screen1{tag = "icon-2,15"; icon_state = "2,15"},/turf/login_stuff/login_click,/area)
+"ia" = (/turf/login_stuff/login_screen1{tag = "icon-3,15"; icon_state = "3,15"},/turf/login_stuff/login_click,/area)
+"ib" = (/turf/login_stuff/login_screen1{tag = "icon-4,15"; icon_state = "4,15"},/turf/login_stuff/login_click,/area)
+"ic" = (/turf/login_stuff/login_screen1{tag = "icon-5,15"; icon_state = "5,15"},/turf/login_stuff/login_click,/area)
+"id" = (/turf/login_stuff/login_screen1{tag = "icon-6,15"; icon_state = "6,15"},/turf/login_stuff/login_click,/area)
+"ie" = (/turf/login_stuff/login_screen1{tag = "icon-7,15"; icon_state = "7,15"},/turf/login_stuff/login_click,/area)
+"if" = (/turf/login_stuff/login_screen1{tag = "icon-8,15"; icon_state = "8,15"},/turf/login_stuff/login_click,/area)
+"ig" = (/turf/login_stuff/login_screen1{tag = "icon-9,15"; icon_state = "9,15"},/turf/login_stuff/login_click,/area)
+"ih" = (/turf/login_stuff/login_screen1{tag = "icon-10,15"; icon_state = "10,15"},/turf/login_stuff/login_click,/area)
+"ii" = (/turf/login_stuff/login_screen1{tag = "icon-11,15"; icon_state = "11,15"},/turf/login_stuff/login_click,/area)
+"ij" = (/turf/login_stuff/login_screen1{tag = "icon-12,15"; icon_state = "12,15"},/turf/login_stuff/login_click,/area)
+"ik" = (/turf/login_stuff/login_screen1{tag = "icon-13,15"; icon_state = "13,15"},/turf/login_stuff/login_click,/area)
+"il" = (/turf/login_stuff/login_screen1{tag = "icon-14,15"; icon_state = "14,15"},/turf/login_stuff/login_click,/area)
+"im" = (/turf/login_stuff/login_screen1{tag = "icon-15,15"; icon_state = "15,15"},/turf/login_stuff/login_click,/area)
+"in" = (/turf/login_stuff/login_screen1{tag = "icon-16,15"; icon_state = "16,15"},/turf/login_stuff/login_click,/area)
+"io" = (/turf/login_stuff/login_screen1{tag = "icon-17,15"; icon_state = "17,15"},/turf/login_stuff/login_click,/area)
+"ip" = (/turf/login_stuff/login_screen1{tag = "icon-0,14"; icon_state = "0,14"},/turf/login_stuff/login_click,/area)
+"iq" = (/turf/login_stuff/login_screen1{tag = "icon-1,14"; icon_state = "1,14"},/turf/login_stuff/login_click,/area)
+"ir" = (/turf/login_stuff/login_screen1{tag = "icon-2,14"; icon_state = "2,14"},/turf/login_stuff/login_click,/area)
+"is" = (/turf/login_stuff/login_screen1{tag = "icon-3,14"; icon_state = "3,14"},/turf/login_stuff/login_click,/area)
+"it" = (/turf/login_stuff/login_screen1{tag = "icon-4,14"; icon_state = "4,14"},/turf/login_stuff/login_click,/area)
+"iu" = (/turf/login_stuff/login_screen1{tag = "icon-5,14"; icon_state = "5,14"},/turf/login_stuff/login_click,/area)
+"iv" = (/turf/login_stuff/login_screen1{tag = "icon-6,14"; icon_state = "6,14"},/turf/login_stuff/login_click,/area)
+"iw" = (/turf/login_stuff/login_screen1{tag = "icon-7,14"; icon_state = "7,14"},/turf/login_stuff/login_click,/area)
+"ix" = (/turf/login_stuff/login_screen1{tag = "icon-8,14"; icon_state = "8,14"},/turf/login_stuff/login_click,/area)
+"iy" = (/turf/login_stuff/login_screen1{tag = "icon-9,14"; icon_state = "9,14"},/turf/login_stuff/login_click,/area)
+"iz" = (/turf/login_stuff/login_screen1{tag = "icon-10,14"; icon_state = "10,14"},/turf/login_stuff/login_click,/area)
+"iA" = (/turf/login_stuff/login_screen1{tag = "icon-11,14"; icon_state = "11,14"},/turf/login_stuff/login_click,/area)
+"iB" = (/turf/login_stuff/login_screen1{tag = "icon-12,14"; icon_state = "12,14"},/turf/login_stuff/login_click,/area)
+"iC" = (/turf/login_stuff/login_screen1{tag = "icon-13,14"; icon_state = "13,14"},/turf/login_stuff/login_click,/area)
+"iD" = (/turf/login_stuff/login_screen1{tag = "icon-14,14"; icon_state = "14,14"},/turf/login_stuff/login_click,/area)
+"iE" = (/turf/login_stuff/login_screen1{tag = "icon-15,14"; icon_state = "15,14"},/turf/login_stuff/login_click,/area)
+"iF" = (/turf/login_stuff/login_screen1{tag = "icon-16,14"; icon_state = "16,14"},/turf/login_stuff/login_click,/area)
+"iG" = (/turf/login_stuff/login_screen1{tag = "icon-17,14"; icon_state = "17,14"},/turf/login_stuff/login_click,/area)
+"iH" = (/turf/login_stuff/login_screen1{tag = "icon-0,13"; icon_state = "0,13"},/turf/login_stuff/login_click,/area)
+"iI" = (/turf/login_stuff/login_screen1{tag = "icon-1,13"; icon_state = "1,13"},/turf/login_stuff/login_click,/area)
+"iJ" = (/turf/login_stuff/login_screen1{tag = "icon-2,13"; icon_state = "2,13"},/turf/login_stuff/login_click,/area)
+"iK" = (/turf/login_stuff/login_screen1{tag = "icon-3,13"; icon_state = "3,13"},/turf/login_stuff/login_click,/area)
+"iL" = (/turf/login_stuff/login_screen1{tag = "icon-4,13"; icon_state = "4,13"},/turf/login_stuff/login_click,/area)
+"iM" = (/turf/login_stuff/login_screen1{tag = "icon-5,13"; icon_state = "5,13"},/turf/login_stuff/login_click,/area)
+"iN" = (/turf/login_stuff/login_screen1{tag = "icon-6,13"; icon_state = "6,13"},/turf/login_stuff/login_click,/area)
+"iO" = (/turf/login_stuff/login_screen1{tag = "icon-7,13"; icon_state = "7,13"},/turf/login_stuff/login_click,/area)
+"iP" = (/turf/login_stuff/login_screen1{tag = "icon-8,13"; icon_state = "8,13"},/turf/login_stuff/login_click,/area)
+"iQ" = (/turf/login_stuff/login_screen1{tag = "icon-9,13"; icon_state = "9,13"},/turf/login_stuff/login_click,/area)
+"iR" = (/turf/login_stuff/login_screen1{tag = "icon-10,13"; icon_state = "10,13"},/turf/login_stuff/login_click,/area)
+"iS" = (/turf/login_stuff/login_screen1{tag = "icon-11,13"; icon_state = "11,13"},/turf/login_stuff/login_click,/area)
+"iT" = (/turf/login_stuff/login_screen1{tag = "icon-12,13"; icon_state = "12,13"},/turf/login_stuff/login_click,/area)
+"iU" = (/turf/login_stuff/login_screen1{tag = "icon-13,13"; icon_state = "13,13"},/turf/login_stuff/login_click,/area)
+"iV" = (/turf/login_stuff/login_screen1{tag = "icon-14,13"; icon_state = "14,13"},/turf/login_stuff/login_click,/area)
+"iW" = (/turf/login_stuff/login_screen1{tag = "icon-15,13"; icon_state = "15,13"},/turf/login_stuff/login_click,/area)
+"iX" = (/turf/login_stuff/login_screen1{tag = "icon-16,13"; icon_state = "16,13"},/turf/login_stuff/login_click,/area)
+"iY" = (/turf/login_stuff/login_screen1{tag = "icon-17,13"; icon_state = "17,13"},/turf/login_stuff/login_click,/area)
+"iZ" = (/turf/login_stuff/login_screen1{tag = "icon-0,12"; icon_state = "0,12"},/turf/login_stuff/login_click,/area)
+"ja" = (/turf/login_stuff/login_screen1{tag = "icon-1,12"; icon_state = "1,12"},/turf/login_stuff/login_click,/area)
+"jb" = (/turf/login_stuff/login_screen1{tag = "icon-2,12"; icon_state = "2,12"},/turf/login_stuff/login_click,/area)
+"jc" = (/turf/login_stuff/login_screen1{tag = "icon-3,12"; icon_state = "3,12"},/turf/login_stuff/login_click,/area)
+"jd" = (/turf/login_stuff/login_screen1{tag = "icon-4,12"; icon_state = "4,12"},/turf/login_stuff/login_click,/area)
+"je" = (/turf/login_stuff/login_screen1{tag = "icon-5,12"; icon_state = "5,12"},/turf/login_stuff/login_click,/area)
+"jf" = (/turf/login_stuff/login_screen1{tag = "icon-6,12"; icon_state = "6,12"},/turf/login_stuff/login_click,/area)
+"jg" = (/turf/login_stuff/login_screen1{tag = "icon-7,12"; icon_state = "7,12"},/turf/login_stuff/login_click,/area)
+"jh" = (/turf/login_stuff/login_screen1{tag = "icon-8,12"; icon_state = "8,12"},/turf/login_stuff/login_click,/area)
+"ji" = (/turf/login_stuff/login_screen1{tag = "icon-9,12"; icon_state = "9,12"},/turf/login_stuff/login_click,/area)
+"jj" = (/turf/login_stuff/login_screen1{tag = "icon-10,12"; icon_state = "10,12"},/turf/login_stuff/login_click,/area)
+"jk" = (/turf/login_stuff/login_screen1{tag = "icon-11,12"; icon_state = "11,12"},/turf/login_stuff/login_click,/area)
+"jl" = (/turf/login_stuff/login_screen1{tag = "icon-12,12"; icon_state = "12,12"},/turf/login_stuff/login_click,/area)
+"jm" = (/turf/login_stuff/login_screen1{tag = "icon-13,12"; icon_state = "13,12"},/turf/login_stuff/login_click,/area)
+"jn" = (/turf/login_stuff/login_screen1{tag = "icon-14,12"; icon_state = "14,12"},/turf/login_stuff/login_click,/area)
+"jo" = (/turf/login_stuff/login_screen1{tag = "icon-15,12"; icon_state = "15,12"},/turf/login_stuff/login_click,/area)
+"jp" = (/turf/login_stuff/login_screen1{tag = "icon-16,12"; icon_state = "16,12"},/turf/login_stuff/login_click,/area)
+"jq" = (/turf/login_stuff/login_screen1{tag = "icon-17,12"; icon_state = "17,12"},/turf/login_stuff/login_click,/area)
+"jr" = (/turf/login_stuff/login_screen1{tag = "icon-0,11"; icon_state = "0,11"},/turf/login_stuff/login_click,/area)
+"js" = (/turf/login_stuff/login_screen1{tag = "icon-1,11"; icon_state = "1,11"},/turf/login_stuff/login_click,/area)
+"jt" = (/turf/login_stuff/login_screen1{tag = "icon-2,11"; icon_state = "2,11"},/turf/login_stuff/login_click,/area)
+"ju" = (/turf/login_stuff/login_screen1{tag = "icon-3,11"; icon_state = "3,11"},/turf/login_stuff/login_click,/area)
+"jv" = (/turf/login_stuff/login_screen1{tag = "icon-4,11"; icon_state = "4,11"},/turf/login_stuff/login_click,/area)
+"jw" = (/turf/login_stuff/login_screen1{tag = "icon-5,11"; icon_state = "5,11"},/turf/login_stuff/login_click,/area)
+"jx" = (/turf/login_stuff/login_screen1{tag = "icon-6,11"; icon_state = "6,11"},/turf/login_stuff/login_click,/area)
+"jy" = (/turf/login_stuff/login_screen1{tag = "icon-7,11"; icon_state = "7,11"},/turf/login_stuff/login_click,/area)
+"jz" = (/turf/login_stuff/login_screen1{tag = "icon-8,11"; icon_state = "8,11"},/turf/login_stuff/login_click,/area)
+"jA" = (/turf/login_stuff/login_screen1{tag = "icon-9,11"; icon_state = "9,11"},/turf/login_stuff/login_click,/area)
+"jB" = (/turf/login_stuff/login_screen1{tag = "icon-10,11"; icon_state = "10,11"},/turf/login_stuff/login_click,/area)
+"jC" = (/turf/login_stuff/login_screen1{tag = "icon-11,11"; icon_state = "11,11"},/turf/login_stuff/login_click,/area)
+"jD" = (/turf/login_stuff/login_screen1{tag = "icon-12,11"; icon_state = "12,11"},/turf/login_stuff/login_click,/area)
+"jE" = (/turf/login_stuff/login_screen1{tag = "icon-13,11"; icon_state = "13,11"},/turf/login_stuff/login_click,/area)
+"jF" = (/turf/login_stuff/login_screen1{tag = "icon-14,11"; icon_state = "14,11"},/turf/login_stuff/login_click,/area)
+"jG" = (/turf/login_stuff/login_screen1{tag = "icon-15,11"; icon_state = "15,11"},/turf/login_stuff/login_click,/area)
+"jH" = (/turf/login_stuff/login_screen1{tag = "icon-16,11"; icon_state = "16,11"},/turf/login_stuff/login_click,/area)
+"jI" = (/turf/login_stuff/login_screen1{tag = "icon-17,11"; icon_state = "17,11"},/turf/login_stuff/login_click,/area)
+"jJ" = (/turf/login_stuff/login_screen1{tag = "icon-0,10"; icon_state = "0,10"},/turf/login_stuff/login_click,/area)
+"jK" = (/turf/login_stuff/login_screen1{tag = "icon-1,10"; icon_state = "1,10"},/turf/login_stuff/login_click,/area)
+"jL" = (/turf/login_stuff/login_screen1{tag = "icon-2,10"; icon_state = "2,10"},/turf/login_stuff/login_click,/area)
+"jM" = (/turf/login_stuff/login_screen1{tag = "icon-3,10"; icon_state = "3,10"},/turf/login_stuff/login_click,/area)
+"jN" = (/turf/login_stuff/login_screen1{tag = "icon-4,10"; icon_state = "4,10"},/turf/login_stuff/login_click,/area)
+"jO" = (/turf/login_stuff/login_screen1{tag = "icon-5,10"; icon_state = "5,10"},/turf/login_stuff/login_click,/area)
+"jP" = (/turf/login_stuff/login_screen1{tag = "icon-6,10"; icon_state = "6,10"},/turf/login_stuff/login_click,/area)
+"jQ" = (/turf/login_stuff/login_screen1{tag = "icon-7,10"; icon_state = "7,10"},/turf/login_stuff/login_click,/area)
+"jR" = (/turf/login_stuff/login_screen1{tag = "icon-8,10"; icon_state = "8,10"},/turf/login_stuff/login_click,/area)
+"jS" = (/turf/login_stuff/login_screen1{tag = "icon-9,10"; icon_state = "9,10"},/turf/login_stuff/login_click,/area)
+"jT" = (/turf/login_stuff/login_screen1{tag = "icon-10,10"; icon_state = "10,10"},/turf/login_stuff/login_click,/area)
+"jU" = (/turf/login_stuff/login_screen1{tag = "icon-11,10"; icon_state = "11,10"},/turf/login_stuff/login_click,/area)
+"jV" = (/turf/login_stuff/login_screen1{tag = "icon-12,10"; icon_state = "12,10"},/turf/login_stuff/login_click,/area)
+"jW" = (/turf/login_stuff/login_screen1{tag = "icon-13,10"; icon_state = "13,10"},/turf/login_stuff/login_click,/area)
+"jX" = (/turf/login_stuff/login_screen1{tag = "icon-14,10"; icon_state = "14,10"},/turf/login_stuff/login_click,/area)
+"jY" = (/turf/login_stuff/login_screen1{tag = "icon-15,10"; icon_state = "15,10"},/turf/login_stuff/login_click,/area)
+"jZ" = (/turf/login_stuff/login_screen1{tag = "icon-16,10"; icon_state = "16,10"},/turf/login_stuff/login_click,/area)
+"ka" = (/turf/login_stuff/login_screen1{tag = "icon-17,10"; icon_state = "17,10"},/turf/login_stuff/login_click,/area)
+"kb" = (/turf/login_stuff/login_screen1{tag = "icon-0,9"; icon_state = "0,9"},/turf/login_stuff/login_click,/area)
+"kc" = (/turf/login_stuff/login_screen1{tag = "icon-1,9"; icon_state = "1,9"},/turf/login_stuff/login_click,/area)
+"kd" = (/turf/login_stuff/login_screen1{tag = "icon-2,9"; icon_state = "2,9"},/turf/login_stuff/login_click,/area)
+"ke" = (/turf/login_stuff/login_screen1{tag = "icon-3,9"; icon_state = "3,9"},/turf/login_stuff/login_click,/area)
+"kf" = (/turf/login_stuff/login_screen1{tag = "icon-4,9"; icon_state = "4,9"},/turf/login_stuff/login_click,/area)
+"kg" = (/turf/login_stuff/login_screen1{tag = "icon-5,9"; icon_state = "5,9"},/turf/login_stuff/login_click,/area)
+"kh" = (/turf/login_stuff/login_screen1{tag = "icon-6,9"; icon_state = "6,9"},/turf/login_stuff/login_click,/area)
+"ki" = (/turf/login_stuff/login_screen1{tag = "icon-7,9"; icon_state = "7,9"},/turf/login_stuff/login_click,/area)
+"kj" = (/turf/login_stuff/login_screen1{tag = "icon-8,9"; icon_state = "8,9"},/turf/login_stuff/login_click,/area)
+"kk" = (/turf/login_stuff/login_screen1{tag = "icon-9,9"; icon_state = "9,9"},/turf/login_stuff/login_click,/area)
+"kl" = (/turf/login_stuff/login_screen1{tag = "icon-10,9"; icon_state = "10,9"},/turf/login_stuff/login_click,/area)
+"km" = (/turf/login_stuff/login_screen1{tag = "icon-11,9"; icon_state = "11,9"},/turf/login_stuff/login_click,/area)
+"kn" = (/turf/login_stuff/login_screen1{tag = "icon-12,9"; icon_state = "12,9"},/turf/login_stuff/login_click,/area)
+"ko" = (/turf/login_stuff/login_screen1{tag = "icon-13,9"; icon_state = "13,9"},/turf/login_stuff/login_click,/area)
+"kp" = (/turf/login_stuff/login_screen1{tag = "icon-14,9"; icon_state = "14,9"},/turf/login_stuff/login_click,/area)
+"kq" = (/turf/login_stuff/login_screen1{tag = "icon-15,9"; icon_state = "15,9"},/turf/login_stuff/login_click,/area)
+"kr" = (/turf/login_stuff/login_screen1{tag = "icon-16,9"; icon_state = "16,9"},/turf/login_stuff/login_click,/area)
+"ks" = (/turf/login_stuff/login_screen1{tag = "icon-17,9"; icon_state = "17,9"},/turf/login_stuff/login_click,/area)
+"kt" = (/turf/login_stuff/login_screen1{tag = "icon-0,8"; icon_state = "0,8"},/turf/login_stuff/login_click,/area)
+"ku" = (/turf/login_stuff/login_screen1{tag = "icon-1,8"; icon_state = "1,8"},/turf/login_stuff/login_click,/area)
+"kv" = (/turf/login_stuff/login_screen1{tag = "icon-2,8"; icon_state = "2,8"},/turf/login_stuff/login_click,/area)
+"kw" = (/turf/login_stuff/login_screen1{tag = "icon-3,8"; icon_state = "3,8"},/turf/login_stuff/login_click,/area)
+"kx" = (/turf/login_stuff/login_screen1{tag = "icon-4,8"; icon_state = "4,8"},/turf/login_stuff/login_click,/area)
+"ky" = (/turf/login_stuff/login_screen1{tag = "icon-5,8"; icon_state = "5,8"},/turf/login_stuff/login_click,/area)
+"kz" = (/turf/login_stuff/login_screen1{tag = "icon-6,8"; icon_state = "6,8"},/turf/login_stuff/login_click,/area)
+"kA" = (/turf/login_stuff/login_screen1{tag = "icon-7,8"; icon_state = "7,8"},/turf/login_stuff/login_click,/area)
+"kB" = (/turf/login_stuff/login_screen1{tag = "icon-8,8"; icon_state = "8,8"},/turf/login_stuff/login_click,/area)
+"kC" = (/turf/login_stuff/login_screen1{tag = "icon-9,8"; icon_state = "9,8"},/turf/login_stuff/login_click,/area)
+"kD" = (/turf/login_stuff/login_screen1{tag = "icon-10,8"; icon_state = "10,8"},/turf/login_stuff/login_click,/area)
+"kE" = (/turf/login_stuff/login_screen1{tag = "icon-11,8"; icon_state = "11,8"},/turf/login_stuff/login_click,/area)
+"kF" = (/turf/login_stuff/login_screen1{tag = "icon-12,8"; icon_state = "12,8"},/turf/login_stuff/login_click,/area)
+"kG" = (/turf/login_stuff/login_screen1{tag = "icon-13,8"; icon_state = "13,8"},/turf/login_stuff/login_click,/area)
+"kH" = (/turf/login_stuff/login_screen1{tag = "icon-14,8"; icon_state = "14,8"},/turf/login_stuff/login_click,/area)
+"kI" = (/turf/login_stuff/login_screen1{tag = "icon-15,8"; icon_state = "15,8"},/turf/login_stuff/login_click,/area)
+"kJ" = (/turf/login_stuff/login_screen1{tag = "icon-16,8"; icon_state = "16,8"},/turf/login_stuff/login_click,/area)
+"kK" = (/turf/login_stuff/login_screen1{tag = "icon-17,8"; icon_state = "17,8"},/turf/login_stuff/login_click,/area)
+"kL" = (/turf/login_stuff/login_screen1{tag = "icon-0,7"; icon_state = "0,7"},/turf/login_stuff/login_click,/area)
+"kM" = (/turf/login_stuff/login_screen1{tag = "icon-1,7"; icon_state = "1,7"},/turf/login_stuff/login_click,/area)
+"kN" = (/turf/login_stuff/login_screen1{tag = "icon-2,7"; icon_state = "2,7"},/turf/login_stuff/login_click,/area)
+"kO" = (/turf/login_stuff/login_screen1{tag = "icon-3,7"; icon_state = "3,7"},/turf/login_stuff/login_click,/area)
+"kP" = (/turf/login_stuff/login_screen1{tag = "icon-4,7"; icon_state = "4,7"},/turf/login_stuff/login_click,/area)
+"kQ" = (/turf/login_stuff/login_screen1{tag = "icon-5,7"; icon_state = "5,7"},/turf/login_stuff/login_click,/area)
+"kR" = (/turf/login_stuff/login_screen1{tag = "icon-6,7"; icon_state = "6,7"},/turf/login_stuff/login_click,/area)
+"kS" = (/turf/login_stuff/login_screen1{tag = "icon-7,7"; icon_state = "7,7"},/turf/login_stuff/login_click,/area)
+"kT" = (/turf/login_stuff/login_screen1{tag = "icon-8,7"; icon_state = "8,7"},/turf/login_stuff/login_click,/area)
+"kU" = (/turf/login_stuff/login_screen1{tag = "icon-9,7"; icon_state = "9,7"},/turf/login_stuff/login_click,/area)
+"kV" = (/turf/login_stuff/login_screen1{tag = "icon-10,7"; icon_state = "10,7"},/turf/login_stuff/login_click,/area)
+"kW" = (/turf/login_stuff/login_screen1{tag = "icon-11,7"; icon_state = "11,7"},/turf/login_stuff/login_click,/area)
+"kX" = (/turf/login_stuff/login_screen1{tag = "icon-12,7"; icon_state = "12,7"},/turf/login_stuff/login_click,/area)
+"kY" = (/turf/login_stuff/login_screen1{tag = "icon-13,7"; icon_state = "13,7"},/turf/login_stuff/login_click,/area)
+"kZ" = (/turf/login_stuff/login_screen1{tag = "icon-14,7"; icon_state = "14,7"},/turf/login_stuff/login_click,/area)
+"la" = (/turf/login_stuff/login_screen1{tag = "icon-15,7"; icon_state = "15,7"},/turf/login_stuff/login_click,/area)
+"lb" = (/turf/login_stuff/login_screen1{tag = "icon-16,7"; icon_state = "16,7"},/turf/login_stuff/login_click,/area)
+"lc" = (/turf/login_stuff/login_screen1{tag = "icon-17,7"; icon_state = "17,7"},/turf/login_stuff/login_click,/area)
+"ld" = (/turf/login_stuff/login_screen1{tag = "icon-0,6"; icon_state = "0,6"},/turf/login_stuff/login_click,/area)
+"le" = (/turf/login_stuff/login_screen1{tag = "icon-1,6"; icon_state = "1,6"},/turf/login_stuff/login_click,/area)
+"lf" = (/turf/login_stuff/login_screen1{tag = "icon-2,6"; icon_state = "2,6"},/turf/login_stuff/login_click,/area)
+"lg" = (/turf/login_stuff/login_screen1{tag = "icon-3,6"; icon_state = "3,6"},/turf/login_stuff/login_click,/area)
+"lh" = (/turf/login_stuff/login_screen1{tag = "icon-4,6"; icon_state = "4,6"},/turf/login_stuff/login_click,/area)
+"li" = (/turf/login_stuff/login_screen1{tag = "icon-5,6"; icon_state = "5,6"},/turf/login_stuff/login_click,/area)
+"lj" = (/turf/login_stuff/login_screen1{tag = "icon-6,6"; icon_state = "6,6"},/turf/login_stuff/login_click,/area)
+"lk" = (/turf/login_stuff/login_screen1{tag = "icon-7,6"; icon_state = "7,6"},/turf/login_stuff/login_click,/area)
+"ll" = (/turf/login_stuff/login_screen1{tag = "icon-8,6"; icon_state = "8,6"},/turf/login_stuff/login_click,/area)
+"lm" = (/turf/login_stuff/login_screen1{tag = "icon-9,6"; icon_state = "9,6"},/turf/login_stuff/login_click,/area)
+"ln" = (/turf/login_stuff/login_screen1{tag = "icon-10,6"; icon_state = "10,6"},/turf/login_stuff/login_click,/area)
+"lo" = (/turf/login_stuff/login_screen1{tag = "icon-11,6"; icon_state = "11,6"},/turf/login_stuff/login_click,/area)
+"lp" = (/turf/login_stuff/login_screen1{tag = "icon-12,6"; icon_state = "12,6"},/turf/login_stuff/login_click,/area)
+"lq" = (/turf/login_stuff/login_screen1{tag = "icon-13,6"; icon_state = "13,6"},/turf/login_stuff/login_click,/area)
+"lr" = (/turf/login_stuff/login_screen1{tag = "icon-14,6"; icon_state = "14,6"},/turf/login_stuff/login_click,/area)
+"ls" = (/turf/login_stuff/login_screen1{tag = "icon-15,6"; icon_state = "15,6"},/turf/login_stuff/login_click,/area)
+"lt" = (/turf/login_stuff/login_screen1{tag = "icon-16,6"; icon_state = "16,6"},/turf/login_stuff/login_click,/area)
+"lu" = (/turf/login_stuff/login_screen1{tag = "icon-17,6"; icon_state = "17,6"},/turf/login_stuff/login_click,/area)
+"lv" = (/turf/login_stuff/login_screen1{tag = "icon-0,5"; icon_state = "0,5"},/turf/login_stuff/login_click,/area)
+"lw" = (/turf/login_stuff/login_screen1{tag = "icon-1,5"; icon_state = "1,5"},/turf/login_stuff/login_click,/area)
+"lx" = (/turf/login_stuff/login_screen1{tag = "icon-2,5"; icon_state = "2,5"},/turf/login_stuff/login_click,/area)
+"ly" = (/turf/login_stuff/login_screen1{tag = "icon-3,5"; icon_state = "3,5"},/turf/login_stuff/login_click,/area)
+"lz" = (/turf/login_stuff/login_screen1{tag = "icon-4,5"; icon_state = "4,5"},/turf/login_stuff/login_click,/area)
+"lA" = (/turf/login_stuff/login_screen1{tag = "icon-5,5"; icon_state = "5,5"},/turf/login_stuff/login_click,/area)
+"lB" = (/turf/login_stuff/login_screen1{tag = "icon-6,5"; icon_state = "6,5"},/turf/login_stuff/login_click,/area)
+"lC" = (/turf/login_stuff/login_screen1{tag = "icon-7,5"; icon_state = "7,5"},/turf/login_stuff/login_click,/area)
+"lD" = (/turf/login_stuff/login_screen1{tag = "icon-8,5"; icon_state = "8,5"},/turf/login_stuff/login_click,/area)
+"lE" = (/turf/login_stuff/login_screen1{tag = "icon-9,5"; icon_state = "9,5"},/turf/login_stuff/login_click,/area)
+"lF" = (/turf/login_stuff/login_screen1{tag = "icon-10,5"; icon_state = "10,5"},/turf/login_stuff/login_click,/area)
+"lG" = (/turf/login_stuff/login_screen1{tag = "icon-11,5"; icon_state = "11,5"},/turf/login_stuff/login_click,/area)
+"lH" = (/turf/login_stuff/login_screen1{tag = "icon-12,5"; icon_state = "12,5"},/turf/login_stuff/login_click,/area)
+"lI" = (/turf/login_stuff/login_screen1{tag = "icon-13,5"; icon_state = "13,5"},/turf/login_stuff/login_click,/area)
+"lJ" = (/turf/login_stuff/login_screen1{tag = "icon-14,5"; icon_state = "14,5"},/turf/login_stuff/login_click,/area)
+"lK" = (/turf/login_stuff/login_screen1{tag = "icon-15,5"; icon_state = "15,5"},/turf/login_stuff/login_click,/area)
+"lL" = (/turf/login_stuff/login_screen1{tag = "icon-16,5"; icon_state = "16,5"},/turf/login_stuff/login_click,/area)
+"lM" = (/turf/login_stuff/login_screen1{tag = "icon-17,5"; icon_state = "17,5"},/turf/login_stuff/login_click,/area)
+"lN" = (/turf/login_stuff/login_screen1{tag = "icon-0,4"; icon_state = "0,4"},/turf/login_stuff/login_click,/area)
+"lO" = (/turf/login_stuff/login_screen1{tag = "icon-1,4"; icon_state = "1,4"},/turf/login_stuff/login_click,/area)
+"lP" = (/turf/login_stuff/login_screen1{tag = "icon-2,4"; icon_state = "2,4"},/turf/login_stuff/login_click,/area)
+"lQ" = (/turf/login_stuff/login_screen1{tag = "icon-3,4"; icon_state = "3,4"},/turf/login_stuff/login_click,/area)
+"lR" = (/turf/login_stuff/login_screen1{tag = "icon-4,4"; icon_state = "4,4"},/turf/login_stuff/login_click,/area)
+"lS" = (/turf/login_stuff/login_screen1{tag = "icon-5,4"; icon_state = "5,4"},/turf/login_stuff/login_click,/area)
+"lT" = (/turf/login_stuff/login_screen1{tag = "icon-6,4"; icon_state = "6,4"},/turf/login_stuff/login_click,/area)
+"lU" = (/turf/login_stuff/login_screen1{tag = "icon-7,4"; icon_state = "7,4"},/turf/login_stuff/login_click,/area)
+"lV" = (/turf/login_stuff/login_screen1{tag = "icon-8,4"; icon_state = "8,4"},/turf/login_stuff/login_click,/area)
+"lW" = (/turf/login_stuff/login_screen1{tag = "icon-9,4"; icon_state = "9,4"},/turf/login_stuff/login_click,/area)
+"lX" = (/turf/login_stuff/login_screen1{tag = "icon-10,4"; icon_state = "10,4"},/turf/login_stuff/login_click,/area)
+"lY" = (/turf/login_stuff/login_screen1{tag = "icon-11,4"; icon_state = "11,4"},/turf/login_stuff/login_click,/area)
+"lZ" = (/turf/login_stuff/login_screen1{tag = "icon-12,4"; icon_state = "12,4"},/turf/login_stuff/login_click,/area)
+"ma" = (/turf/login_stuff/login_screen1{tag = "icon-13,4"; icon_state = "13,4"},/turf/login_stuff/login_click,/area)
+"mb" = (/turf/login_stuff/login_screen1{tag = "icon-14,4"; icon_state = "14,4"},/turf/login_stuff/login_click,/area)
+"mc" = (/turf/login_stuff/login_screen1{tag = "icon-15,4"; icon_state = "15,4"},/turf/login_stuff/login_click,/area)
+"md" = (/turf/login_stuff/login_screen1{tag = "icon-16,4"; icon_state = "16,4"},/turf/login_stuff/login_click,/area)
+"me" = (/turf/login_stuff/login_screen1{tag = "icon-17,4"; icon_state = "17,4"},/turf/login_stuff/login_click,/area)
+"mf" = (/turf/login_stuff/login_screen1{tag = "icon-0,3"; icon_state = "0,3"},/turf/login_stuff/login_click,/area)
+"mg" = (/turf/login_stuff/login_screen1{tag = "icon-1,3"; icon_state = "1,3"},/turf/login_stuff/login_click,/area)
+"mh" = (/turf/login_stuff/login_screen1{tag = "icon-2,3"; icon_state = "2,3"},/turf/login_stuff/login_click,/area)
+"mi" = (/turf/login_stuff/login_screen1{tag = "icon-3,3"; icon_state = "3,3"},/turf/login_stuff/login_click,/area)
+"mj" = (/turf/login_stuff/login_screen1{tag = "icon-4,3"; icon_state = "4,3"},/turf/login_stuff/login_click,/area)
+"mk" = (/turf/login_stuff/login_screen1{tag = "icon-5,3"; icon_state = "5,3"},/turf/login_stuff/login_click,/area)
+"ml" = (/turf/login_stuff/login_screen1{tag = "icon-6,3"; icon_state = "6,3"},/turf/login_stuff/login_click,/area)
+"mm" = (/turf/login_stuff/login_screen1{tag = "icon-7,3"; icon_state = "7,3"},/turf/login_stuff/login_click,/area)
+"mn" = (/turf/login_stuff/login_screen1{tag = "icon-8,3"; icon_state = "8,3"},/turf/login_stuff/login_click,/area)
+"mo" = (/turf/login_stuff/login_screen1{tag = "icon-9,3"; icon_state = "9,3"},/turf/login_stuff/login_click,/area)
+"mp" = (/turf/login_stuff/login_screen1{tag = "icon-10,3"; icon_state = "10,3"},/turf/login_stuff/login_click,/area)
+"mq" = (/turf/login_stuff/login_screen1{tag = "icon-11,3"; icon_state = "11,3"},/turf/login_stuff/login_click,/area)
+"mr" = (/turf/login_stuff/login_screen1{tag = "icon-12,3"; icon_state = "12,3"},/turf/login_stuff/login_click,/area)
+"ms" = (/turf/login_stuff/login_screen1{tag = "icon-13,3"; icon_state = "13,3"},/turf/login_stuff/login_click,/area)
+"mt" = (/turf/login_stuff/login_screen1{tag = "icon-14,3"; icon_state = "14,3"},/turf/login_stuff/login_click,/area)
+"mu" = (/turf/login_stuff/login_screen1{tag = "icon-15,3"; icon_state = "15,3"},/turf/login_stuff/login_click,/area)
+"mv" = (/turf/login_stuff/login_screen1{tag = "icon-16,3"; icon_state = "16,3"},/turf/login_stuff/login_click,/area)
+"mw" = (/turf/login_stuff/login_screen1{tag = "icon-17,3"; icon_state = "17,3"},/turf/login_stuff/login_click,/area)
+"mx" = (/turf/login_stuff/login_screen1{tag = "icon-0,2"; icon_state = "0,2"},/turf/login_stuff/login_click,/area)
+"my" = (/turf/login_stuff/login_screen1{tag = "icon-1,2"; icon_state = "1,2"},/turf/login_stuff/login_click,/area)
+"mz" = (/turf/login_stuff/login_screen1{tag = "icon-2,2"; icon_state = "2,2"},/turf/login_stuff/login_click,/area)
+"mA" = (/turf/login_stuff/login_screen1{tag = "icon-3,2"; icon_state = "3,2"},/turf/login_stuff/login_click,/area)
+"mB" = (/turf/login_stuff/login_screen1{tag = "icon-4,2"; icon_state = "4,2"},/turf/login_stuff/login_click,/area)
+"mC" = (/turf/login_stuff/login_screen1{tag = "icon-5,2"; icon_state = "5,2"},/turf/login_stuff/login_click,/area)
+"mD" = (/turf/login_stuff/login_screen1{tag = "icon-6,2"; icon_state = "6,2"},/turf/login_stuff/login_click,/area)
+"mE" = (/turf/login_stuff/login_screen1{tag = "icon-7,2"; icon_state = "7,2"},/turf/login_stuff/login_click,/area)
+"mF" = (/turf/login_stuff/login_screen1{tag = "icon-8,2"; icon_state = "8,2"},/turf/login_stuff/login_click,/area)
+"mG" = (/turf/login_stuff/login_screen1{tag = "icon-9,2"; icon_state = "9,2"},/turf/login_stuff/login_click,/area)
+"mH" = (/turf/login_stuff/login_screen1{tag = "icon-10,2"; icon_state = "10,2"},/turf/login_stuff/login_click,/area)
+"mI" = (/turf/login_stuff/login_screen1{tag = "icon-11,2"; icon_state = "11,2"},/turf/login_stuff/login_click,/area)
+"mJ" = (/turf/login_stuff/login_screen1{tag = "icon-12,2"; icon_state = "12,2"},/turf/login_stuff/login_click,/area)
+"mK" = (/turf/login_stuff/login_screen1{tag = "icon-13,2"; icon_state = "13,2"},/turf/login_stuff/login_click,/area)
+"mL" = (/turf/login_stuff/login_screen1{tag = "icon-14,2"; icon_state = "14,2"},/turf/login_stuff/login_click,/area)
+"mM" = (/turf/login_stuff/login_screen1{tag = "icon-15,2"; icon_state = "15,2"},/turf/login_stuff/login_click,/area)
+"mN" = (/turf/login_stuff/login_screen1{tag = "icon-16,2"; icon_state = "16,2"},/turf/login_stuff/login_click,/area)
+"mO" = (/turf/login_stuff/login_screen1{tag = "icon-17,2"; icon_state = "17,2"},/turf/login_stuff/login_click,/area)
+"mP" = (/turf/login_stuff/login_screen1{tag = "icon-0,1"; icon_state = "0,1"},/turf/login_stuff/login_click,/area)
+"mQ" = (/turf/login_stuff/login_screen1{tag = "icon-1,1"; icon_state = "1,1"},/turf/login_stuff/login_click,/area)
+"mR" = (/turf/login_stuff/login_screen1{tag = "icon-2,1"; icon_state = "2,1"},/turf/login_stuff/login_click,/area)
+"mS" = (/turf/login_stuff/login_screen1{tag = "icon-3,1"; icon_state = "3,1"},/turf/login_stuff/login_click,/area)
+"mT" = (/turf/login_stuff/login_screen1{tag = "icon-4,1"; icon_state = "4,1"},/turf/login_stuff/login_click,/area)
+"mU" = (/turf/login_stuff/login_screen1{tag = "icon-5,1"; icon_state = "5,1"},/turf/login_stuff/login_click,/area)
+"mV" = (/turf/login_stuff/login_screen1{tag = "icon-6,1"; icon_state = "6,1"},/turf/login_stuff/login_click,/area)
+"mW" = (/turf/login_stuff/login_screen1{tag = "icon-7,1"; icon_state = "7,1"},/turf/login_stuff/login_click,/area)
+"mX" = (/turf/login_stuff/login_screen1{tag = "icon-8,1"; icon_state = "8,1"},/turf/login_stuff/login_click,/area)
+"mY" = (/turf/login_stuff/login_screen1{tag = "icon-9,1"; icon_state = "9,1"},/turf/login_stuff/login_click,/area)
+"mZ" = (/turf/login_stuff/login_screen1{tag = "icon-10,1"; icon_state = "10,1"},/turf/login_stuff/login_click,/area)
+"na" = (/turf/login_stuff/login_screen1{tag = "icon-11,1"; icon_state = "11,1"},/turf/login_stuff/login_click,/area)
+"nb" = (/turf/login_stuff/login_screen1{tag = "icon-12,1"; icon_state = "12,1"},/turf/login_stuff/login_click,/area)
+"nc" = (/turf/login_stuff/login_screen1{tag = "icon-13,1"; icon_state = "13,1"},/turf/login_stuff/login_click,/area)
+"nd" = (/turf/login_stuff/login_screen1{tag = "icon-14,1"; icon_state = "14,1"},/turf/login_stuff/login_click,/area)
+"ne" = (/turf/login_stuff/login_screen1{tag = "icon-15,1"; icon_state = "15,1"},/turf/login_stuff/login_click,/area)
+"nf" = (/turf/login_stuff/login_screen1{tag = "icon-16,1"; icon_state = "16,1"},/turf/login_stuff/login_click,/area)
+"ng" = (/turf/login_stuff/login_screen1{tag = "icon-17,1"; icon_state = "17,1"},/turf/login_stuff/login_click,/area)
+"nh" = (/turf/login_stuff/login_screen1{tag = "icon-0,0"; icon_state = "0,0"},/turf/login_stuff/login_click,/area)
+"ni" = (/turf/login_stuff/login_screen1{tag = "icon-1,0"; icon_state = "1,0"},/turf/login_stuff/login_click,/area)
+"nj" = (/turf/login_stuff/login_screen1{tag = "icon-2,0"; icon_state = "2,0"},/turf/login_stuff/login_click,/area)
+"nk" = (/turf/login_stuff/login_screen1{tag = "icon-3,0"; icon_state = "3,0"},/turf/login_stuff/login_click,/area)
+"nl" = (/turf/login_stuff/login_screen1{tag = "icon-4,0"; icon_state = "4,0"},/turf/login_stuff/login_click,/area)
+"nm" = (/turf/login_stuff/login_screen1{tag = "icon-5,0"; icon_state = "5,0"},/turf/login_stuff/login_click,/area)
+"nn" = (/turf/login_stuff/login_screen1{tag = "icon-6,0"; icon_state = "6,0"},/turf/login_stuff/login_click,/area)
+"no" = (/turf/login_stuff/login_screen1{tag = "icon-7,0"; icon_state = "7,0"},/turf/login_stuff/login_click,/area)
+"np" = (/turf/login_stuff/login_screen1{tag = "icon-8,0"; icon_state = "8,0"},/turf/login_stuff/login_click,/area)
+"nq" = (/turf/login_stuff/login_screen1{tag = "icon-9,0"; icon_state = "9,0"},/turf/login_stuff/login_click,/area)
+"nr" = (/turf/login_stuff/login_screen1{tag = "icon-10,0"; icon_state = "10,0"},/turf/login_stuff/login_click,/area)
+"ns" = (/turf/login_stuff/login_screen1{tag = "icon-11,0"; icon_state = "11,0"},/turf/login_stuff/login_click,/area)
+"nt" = (/turf/login_stuff/login_screen1{tag = "icon-12,0"; icon_state = "12,0"},/turf/login_stuff/login_click,/area)
+"nu" = (/turf/login_stuff/login_screen1{tag = "icon-13,0"; icon_state = "13,0"},/turf/login_stuff/login_click,/area)
+"nv" = (/turf/login_stuff/login_screen1{tag = "icon-14,0"; icon_state = "14,0"},/turf/login_stuff/login_click,/area)
+"nw" = (/turf/login_stuff/login_screen1{tag = "icon-15,0"; icon_state = "15,0"},/turf/login_stuff/login_click,/area)
+"nx" = (/turf/login_stuff/login_screen1{tag = "icon-16,0"; icon_state = "16,0"},/turf/login_stuff/login_click,/area)
+"ny" = (/turf/login_stuff/login_screen1{tag = "icon-17,0"; icon_state = "17,0"},/turf/login_stuff/login_click,/area)
+"nz" = (/turf/sand,/turf/teleports/telefromoutskirt1,/area)
+"nA" = (/turf/spath,/turf/teleports/telefromoutskirt1,/area)
+"nB" = (/turf/spath,/area)
+"nC" = (/turf/sand,/turf/cliff1,/turf/cliff3,/area)
+"nD" = (/turf/sand,/turf/cliff3,/area)
+"nE" = (/turf/sand,/turf/cliff2,/turf/cliff3,/area)
+"nF" = (/turf/sand,/turf/teleports/teletooutskirt3,/area)
+"nG" = (/turf/sand,/turf/cliff1,/area)
+"nH" = (/turf/sand,/turf/cliff2,/area)
+"nI" = (/turf/sstairs,/area)
+"nJ" = (/turf/Darkness,/turf/teleports/teletocave1,/area)
+"nK" = (/turf/sand,/turf/cliff3,/turf/cliff1,/turf/cliff3,/area)
+"nL" = (/turf/sand,/turf/cliff3,/turf/cliff2,/turf/cliff3,/area)
+"nM" = (/turf/spath,/turf/teleports/teletooutskirt3,/area)
+"nN" = (/turf/sand,/turf/cliff3,/turf/cliff1,/area)
+"nO" = (/turf/sand,/turf/cliff3,/turf/cliff2,/area)
+"nP" = (/turf/Darkness,/turf/teleports/teletocave2,/area)
+"nQ" = (/turf/grass3,/area)
+"nR" = (/turf/grass,/area)
+"nS" = (/turf/grass2,/area)
+"nT" = (/turf/grass4,/area)
+"nU" = (/turf/water1,/area)
+"nV" = (/turf/water4,/area)
+"nW" = (/turf/water,/area)
+"nX" = (/turf/water2,/area)
+"nY" = (/turf/grass1,/area)
+"nZ" = (/turf/water3,/area)
+"oa" = (/turf/sand,/turf/teleports/teletooutskirt2,/area)
+"ob" = (/turf/spath,/turf/teleports/teletooutskirt2,/area)
+"oc" = (/turf/sand,/turf/teleports/teletooutskirt2,/turf/teleports/teletooutskirt3,/area)
+"od" = (/mob/souless/W_Goon1,/turf/sand,/area)
+"oe" = (/turf/sstairs,/turf/teleports/telefromcave1,/area)
+"of" = (/mob/souless/Pharoh,/turf/sand,/area)
+"og" = (/turf/Shibusen/path,/turf/Shibusen/wall1,/area)
+"oh" = (/turf/Shibusen/path,/turf/Shibusen/wall2,/area)
+"oi" = (/turf/sstairs,/turf/teleports/telefromcave2,/area)
+"oj" = (/turf/sand,/turf/teleports/telefromoutskirt2,/area)
+"ok" = (/turf/spath,/turf/teleports/telefromoutskirt2,/area)
+"ol" = (/turf/Darkness,/area)
+"om" = (/mob/souless/W_Goon1,/turf/spath,/area)
+"on" = (/turf/sand,/turf/teleports/telefromoutskirt3,/area)
+"oo" = (/turf/spath,/turf/teleports/telefromoutskirt3,/area)
+"op" = (/mob/souless/W_Goon1,/turf/sstairs,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababacadaeafagahaiajakalamanabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaoapaqarasatauavawaxayazabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaAaBaCaDaEaFaGaHaIaJaKaLabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaMaNaOaPaQaRaSaTaUaVaWaXabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaYaZbabbbcbdbebfbgbhbibjabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababbkblbmbnbobpbqbrbsbtbubvabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababbwbxbybzbAbBbCbDbEbFbGbHabababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababbIbJbKbLbMbNbObPbQbRbSbTabababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbWbWbWbWbWbWbWbWbWbWbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bXbYbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZcabXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababababababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcecdcfcdcecdcdcdcdcecdcgcdcecdcgchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcicbababababababababcjckbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdclcdcmcdclcdcdcdcdclcdclcdclcdclchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcicncoababababcjcnckbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcgcdcecdcgcdcdcdcdcecdcgcdcecdcgchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdclcdclcdclcdcdcdcdclcdclcdclcdclchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcgcdcecdcgcdcdcdcdcecdcgcdcecdcgchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdclcdclcdclcdcdcdcdclcdclcdclcdclchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdcgcdcgcdcgcdcdcdcdcgcdcgcdcgcdcgchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcccdclcdclcdclcdcdcdcdclcdclcdclcdclchbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXcpcpcpcpcpcpcpcdcdcdcdcpcpcpcpcpcpcpcpbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycbababababcbbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcybX
+bXbXbXbXbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHcbababababcbbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHbX
+bXbXbXbXbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcbababababcbbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQbX
+bXbXbXbXbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcbababababcbbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZbX
+bXbXbXbXbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdicbababababcbbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdibX
+bXbXbXbXbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrcbababababcbbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrbX
+bXbXbXbXbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAcbababababcbbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAbX
+bXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXcbababababcbbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXcbababababcbbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXcjcncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncnckababababcicncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncobXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcicncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncoababababcjcncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncnckbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdKdLdMdNdOdPdQdRdSdTdUbXcbababababcbbXdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdVdWdXdYdZeaebecedbX
+bXbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcyeeefegeheiejekelemeneobXcbababababcbbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcyepeqereseteuevewexbX
+bXbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHeyezeAeBeCeDeEeFeGeHeIbXcbababababcbbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHeJeKeLeMeNeOePeQeRbX
+bXbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQeSeTeUeVeWeXeYeZfafbfcbXcbababababcbbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQfdfefffgfhfifjfkflbX
+bXbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZfmfnfofpfqfrfsftfufvfwbXcbababababcbbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZfxfyfzfAfBfCfDfEfFbX
+bXbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdifGfHfIfJfKfLfMfNfOfPfQbXcbababababcbbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdifRfSfTfUfVfWfXfYfZbX
+bXbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrgagbgcgdgegfggghgigjgkbXcbababababcbbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrglgmgngogpgqgrgsgtbX
+bXbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAgugvgwgxgygzgAgBgCgDgEbXcbababababcbbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAgFgGgHgIgJgKgLgMgNbX
+bXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXcbababababcbbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXgObXbXbXbXbX
+bXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXcbababababcbbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXcjcncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncnckababababcicncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncobXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcbabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababcbbXbX
+bXbXcicncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncoababababcjcncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncncnckbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJdBdCdDdEdFdGdHdIdJbX
+bXbXbXbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcybXcbababababcbbXcqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcycqcrcsctcucvcwcxcybX
+bXbXbXbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHbXcbababababcbbXczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHczcAcBcCcDcEcFcGcHbX
+bXbXbXbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQbXcbababababcbbXcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQcIcJcKcLcMcNcOcPcQbX
+bXbXbXbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZbXcbababababcbbXcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZcRcScTcUcVcWcXcYcZbX
+bXbXbXbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdibXcbababababcbbXdadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdidadbdcdddedfdgdhdibX
+bXbXbXbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrbXcbababababcbbXdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrdjdkdldmdndodpdqdrbX
+bXbXbXbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAbXcbababababcbbXdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAdsdtdudvdwdxdydzdAbX
+bXbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXcbababababcbbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbX
+bXbXbXbXbXgPbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXcbababababcbbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababcbababababcbababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababcbababababcbababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababcbababababcbababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXcbababababcbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+gQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgRgSgSgSgSgRgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQgQ
+"}
+
+(1,1,2) = {"
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgUgVgVgVgVgVgVgVgVgVgVgVgVgVgWgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYhahbgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYhchdgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYhehfgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgVgVgVgVgVgYgYgYgYgYgVgVgVgVgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgUgVgVgVgVgVgVgVgVgVgWgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgYgYgYgYgYgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYhigYgYgYgYgYhjgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgThgbVbVbVhhgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgVgXgYgYgYgYgYgYgYgZgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgVgVgVhkhkhkgVgVgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgWgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgVgVgVgVgVgVgVgVgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgUgVgVgVgVgVgVgVgVgVgVgWgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgZgVgVgVgVgVgVgVgVgXgYgYgYgZgTgTgTgTgTgTgTgTgVgVgVgVgVgVgVgVgVgVgVgVgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgXgYgYgYgZgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgVhlhlhlgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+hmgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+hnhohphqhrhshthuhvhwhxhyhzhAhBhChDhEgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+hFhGhHhIhJhKhLhMhNhOhPhQhRhShThUhVhWgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+hXhYhZiaibicidieifigihiiijikiliminiogTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ipiqirisitiuiviwixiyiziAiBiCiDiEiFiGgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+iHiIiJiKiLiMiNiOiPiQiRiSiTiUiViWiXiYgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+iZjajbjcjdjejfjgjhjijjjkjljmjnjojpjqgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+jrjsjtjujvjwjxjyjzjAjBjCjDjEjFjGjHjIgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+jJjKjLjMjNjOjPjQjRjSjTjUjVjWjXjYjZkagTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+kbkckdkekfkgkhkikjkkklkmknkokpkqkrksgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ktkukvkwkxkykzkAkBkCkDkEkFkGkHkIkJkKgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+kLkMkNkOkPkQkRkSkTkUkVkWkXkYkZlalblcgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ldlelflglhliljlklllmlnlolplqlrlsltlugTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+lvlwlxlylzlAlBlClDlElFlGlHlIlJlKlLlMgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+lNlOlPlQlRlSlTlUlVlWlXlYlZmambmcmdmegTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+mfmgmhmimjmkmlmmmnmompmqmrmsmtmumvmwgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+mxmymzmAmBmCmDmEmFmGmHmImJmKmLmMmNmOgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+mPmQmRmSmTmUmVmWmXmYmZnanbncndnenfnggTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+nhninjnknlnmnnnonpnqnrnsntnunvnwnxnygTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+"}
+
+(1,1,3) = {"
+nznznznznznznznznznznznznznznznznznznznznznznznznznznAnAnAnAnznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznznz
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanCnDnDnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanCnDnDnDnDnDnDnDbUnInIbUbUbUbUnInIbUnDnDnDnDnDnDnDnDnEaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaabUnInIbUnJnJbUnInIbUaaaaaaaaaaaaaaaanHaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanKnDnDnGaaaaaaaaaaaaaabUnInIbUnJnJbUnInIbUaaaaaaaaaaaaaaaanHnDnEaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanHaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanHaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaabUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUaanHaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaabUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUaanHaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanCnDnGaaaabUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUaanHnDnLaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaanGaaaabUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUaanHaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaabUbUbUbUbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUnInInInInInIbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnM
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnM
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnM
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnM
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanCnDnDnDnDnDnDnDnDnEaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanKnDnDnDnDnDnDnNaaaaaaaaaaaaaaaanOnDnDnDnDnDnDnEnF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaanHnF
+nBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHnF
+nBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHnF
+nBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUnPnPbUnInIbUaaaaaaaaaaaanHnF
+nBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUnPnPbUnInIbUaaaaaaaaaaaanHnF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHnF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHnF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHnF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUnF
+aaaaaaaaaaaaaaaanQnQnQnQnQnQnQnQnQnQnQaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUnF
+aaaaaanQnQnQnQnQnRnRnRnRnRnRnRnRnRnRnRnQnQnQnQaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUnF
+aaaanSnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUnF
+aaaanSnRnRnRaanUnUnUnUnUnUnUnUnUnUnUnUnUaanRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUnF
+aaaanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUnF
+aaaanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUnF
+aaaanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaanF
+aanSnRnRnRaanVnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRaanVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXaanRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnWnXnRnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXaanRnRnRnTaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXaanRnRnTaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnVnWnWnWnWnWnWnWnWnWnWnWnWnWnXaanRnRnTaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRaanVnWnWnWnWnWnWnWnWnWnWnWnXaanRnRnRnTaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnXaanRnRnRnRnTaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnRnVnWnWnWnWnWnWnWnWnWnWnXnRnRnRnRnYaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aanSnRnRnRaanZnZnZnZnZnZnZnZnZnZaanRnRnRnYaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaanSnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnTaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaanSnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnRnTaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaanYnYnYnYnYnYnYnYnYnYnYnYnYnYnYnYaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanF
+oaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoboboboboaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoc
+"}
+
+(1,1,4) = {"
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTbUbUnBnBnBnBbUbUgTgTgTgTgTgTgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTbUbUnBnBnBnBbUbUgTgTgTgTgTgTgT
+aaodaaaaaabUbUaaaaaaaaaaaaaaaaodaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTbUbUoeoeoeoebUbUgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaodaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaodbUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ofaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaodaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+odaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaodaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaabUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaodaabUaaaabUaaaaodaaaabUbUgTgTgTgTgTgTgTbUbUaabUaaaaaaaaaaodaaaaaaaaaaaaaabUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaabUbUbUbUaaaaaaaaaaaaaaaabUaaaaaaaaodaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaabUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaabUbUbUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUbUbUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaabUaabUbUbUbUbUbUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaodaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgWgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+ogabababogabababogabababogababohgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgVgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+"}
+
+(1,1,5) = {"
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUgTgTgTgTgTgTgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTbUbUnBnBnBnBbUbUgTgTgTgTgTgTgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTbUbUnBnBnBnBbUbUgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaodaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTbUbUoioioioibUbUgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTbUbUbUbUbUbUbUbUgTgTgTgTgTgTgT
+aaodaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaodaabUbUaaaaaaaaaaaaaaaaaaodbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaodaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaodaaaaaabUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaodaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUaaaabUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaodaaaabUaaaabUaaaaaaaaodbUbUgTgTgTgTgTgTgTbUbUaabUaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaabUbUbUbUaaaaaaaaaaaaaaaabUaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaabUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaodaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaabUbUbUbUaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaabUbUbUbUaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaabUaabUbUbUbUbUbUaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaofaaaaaaaaaaaabUbUgTgTgTgTgTgTgTbUbUaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaabUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgTgTgTgTgTgTgTbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+"}
+
+(1,1,6) = {"
+ojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojokokokokojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojojoj
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaa
+aaaaaaaaaaaaaaaanCnDnDnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanKnDnDnDnDnDnDnNaaaaaaaaaaaaaaaanOnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanGaaaaaaaaaaaanGaaodaaaaaaaaaaaanHaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanGaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanGaaaaaaaaodaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaa
+aanGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+aanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodnHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+aanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+aanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+aabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaanBaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaanBaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaanBaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaanBaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUodaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaodaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanCnDnDnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBomaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaodaaaanHaaaaaaaaaaaaaaaanBnBnBaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanKnDnDnDnDnDnDnNaaaaaaaaaaaaaaaanOnDnDnDnDnDnDnEaanBnBnBaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaanHaanBnBnBaaaa
+aaaaaaaaodaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHaanBnBnBaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaodaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaodaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaodaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBomnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaomnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,7) = {"
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+oonBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+oonBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+oonBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+oonBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBomnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnB
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaanCnDnDnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaanGodaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnKnDnDnDnDnDnDnNaaaaaaaaaaaaaaaanOnDnDnDnDnDnDnEaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaanGaaaaaaaaaaaaaaaanHaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaabUnInIbUbUbUbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaodaaaaaabUnInIbUbUbUbUopnIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaodaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaabUnInIbUololbUnInIbUaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onnGaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanHaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBomnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaodaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaa
+onbUbUbUbUbUbUbUbUbUbUnInInInIbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaodaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBomaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaodaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaanBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBomnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaodaaaa
+onaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBnBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,8) = {"
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+gTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgT
+"}

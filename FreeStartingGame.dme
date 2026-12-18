@@ -1,0 +1,43 @@
+// DM Environment file for FreeStartingGame.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "backup"
+#define FILE_DIR "Hub Medals Pics"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Ai_Monsters.dm"
+#include "Automatic_Stuff.dm"
+#include "Character_Checking.dm"
+#include "Chat.dm"
+#include "Clothes&Stuff.dm"
+#include "Combat_Verbs.dm"
+#include "DamageDisplay.dm"
+#include "FreeStartingGame.dm"
+#include "Hud_Interface.dm"
+#include "leveling.dm"
+#include "Login_Stuff.dm"
+#include "Meister_Codes.dm"
+#include "NPC.dm"
+#include "Objects.dm"
+#include "Souls.dm"
+#include "Staff_Verbs.dm"
+#include "Stat_Panels.dm"
+#include "teleports.dm"
+#include "test.dm"
+#include "Turfs.dm"
+#include "Variables.dm"
+#include "Witch Codes.dm"
+#include "World_Proc.dm"
+#include "New Skin.dmf"
+#include "map.dmm"
+// END_INCLUDE
+

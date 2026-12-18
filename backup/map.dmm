@@ -1,0 +1,1342 @@
+"aa" = (/turf/sand,/area)
+"ab" = (/turf/Shibusen/path,/area)
+"ac" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"ad" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"ae" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"af" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"ag" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"ah" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"ai" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"aj" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"ak" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"al" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,7"; icon_state = "9,7"},/area)
+"am" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,7"; icon_state = "10,7"},/area)
+"an" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,7"; icon_state = "11,7"},/area)
+"ao" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"ap" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"aq" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"ar" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"as" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"at" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"au" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"av" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"aw" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"ax" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,6"; icon_state = "9,6"},/area)
+"ay" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,6"; icon_state = "10,6"},/area)
+"az" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,6"; icon_state = "11,6"},/area)
+"aA" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"aB" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"aC" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"aD" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"aE" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"aF" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"aG" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"aH" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"aI" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"aJ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,5"; icon_state = "9,5"},/area)
+"aK" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,5"; icon_state = "10,5"},/area)
+"aL" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,5"; icon_state = "11,5"},/area)
+"aM" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"aN" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"aO" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"aP" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"aQ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"aR" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"aS" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"aT" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"aU" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"aV" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,4"; icon_state = "9,4"},/area)
+"aW" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,4"; icon_state = "10,4"},/area)
+"aX" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,4"; icon_state = "11,4"},/area)
+"aY" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"aZ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"ba" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"bb" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"bc" = (/turf/Shibusen/Shibusen{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"bd" = (/turf/Shibusen/Shibusen{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"be" = (/turf/Shibusen/Shibusen{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"bf" = (/turf/Shibusen/Shibusen{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"bg" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"bh" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,3"; icon_state = "9,3"},/area)
+"bi" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,3"; icon_state = "10,3"},/area)
+"bj" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,3"; icon_state = "11,3"},/area)
+"bk" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"bl" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"bm" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"bn" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"bo" = (/turf/Shibusen/Shibusen{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"bp" = (/turf/Shibusen/Shibusen{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"bq" = (/turf/Shibusen/Shibusen{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"br" = (/turf/Shibusen/Shibusen{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"bs" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"bt" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,2"; icon_state = "9,2"},/area)
+"bu" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,2"; icon_state = "10,2"},/area)
+"bv" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,2"; icon_state = "11,2"},/area)
+"bw" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"bx" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,1"; icon_state = "1,1"},/turf/Dense,/area)
+"by" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,1"; icon_state = "2,1"},/turf/Dense,/area)
+"bz" = (/turf/Shibusen/Shibusen{tag = "icon-3,1"; icon_state = "3,1"},/turf/Dense,/area)
+"bA" = (/turf/Shibusen/Shibusen{tag = "icon-4,1"; icon_state = "4,1"},/turf/Dense,/area)
+"bB" = (/turf/Shibusen/Shibusen{tag = "icon-5,1"; icon_state = "5,1"},/turf/Dense,/area)
+"bC" = (/turf/Shibusen/Shibusen{tag = "icon-6,1"; icon_state = "6,1"},/turf/Dense,/area)
+"bD" = (/turf/Shibusen/Shibusen{tag = "icon-7,1"; icon_state = "7,1"},/turf/Dense,/area)
+"bE" = (/turf/Shibusen/Shibusen{tag = "icon-8,1"; icon_state = "8,1"},/turf/Dense,/area)
+"bF" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,1"; icon_state = "9,1"},/turf/Dense,/area)
+"bG" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,1"; icon_state = "10,1"},/turf/Dense,/area)
+"bH" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,1"; icon_state = "11,1"},/area)
+"bI" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"bJ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"bK" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"bL" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"bM" = (/turf/Shibusen/Shibusen{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"bN" = (/turf/Shibusen/Shibusen{tag = "icon-5,0"; icon_state = "5,0"},/turf/teleports/teletoshibusen,/area)
+"bO" = (/turf/Shibusen/Shibusen{tag = "icon-6,0"; icon_state = "6,0"},/turf/teleports/teletoshibusen,/area)
+"bP" = (/turf/Shibusen/Shibusen{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"bQ" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-8,0"; icon_state = "8,0"},/turf/Dense,/area)
+"bR" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-9,0"; icon_state = "9,0"},/turf/Dense,/area)
+"bS" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-10,0"; icon_state = "10,0"},/turf/Dense,/area)
+"bT" = (/turf/Shibusen/path,/turf/Shibusen/Shibusen{tag = "icon-11,0"; icon_state = "11,0"},/area)
+"bU" = (/turf/Shibusen/cliff,/area)
+"bV" = (/turf/Shibusen/Stairs2,/area)
+"bW" = (/turf/Shibusen/Stairs1,/area)
+"bX" = (/turf/Shibusen/path2,/area)
+"bY" = (/turf/Shibusen/Side_Walk6,/area)
+"bZ" = (/turf/Shibusen/Side_Walk2,/area)
+"ca" = (/turf/Shibusen/Side_Walk3,/area)
+"cb" = (/turf/Shibusen/Side_Walk5,/area)
+"cc" = (/turf/Shibusen/Side_Walk1,/area)
+"cd" = (/turf/Shibusen/Side_Walk4,/area)
+"ce" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"cf" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"cg" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"ch" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"ci" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"cj" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"ck" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"cl" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"cm" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"cn" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"co" = (/turf/Shibusen/House{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"cp" = (/turf/Shibusen/House{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"cq" = (/turf/Shibusen/House{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"cr" = (/turf/Shibusen/House{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"cs" = (/turf/Shibusen/House{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"ct" = (/turf/Shibusen/House{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"cu" = (/turf/Shibusen/House{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"cv" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"cw" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"cx" = (/turf/Shibusen/House{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"cy" = (/turf/Shibusen/House{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"cz" = (/turf/Shibusen/House{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"cA" = (/turf/Shibusen/House{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"cB" = (/turf/Shibusen/House{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"cC" = (/turf/Shibusen/House{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"cD" = (/turf/Shibusen/House{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"cE" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"cF" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"cG" = (/turf/Shibusen/House{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"cH" = (/turf/Shibusen/House{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"cI" = (/turf/Shibusen/House{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"cJ" = (/turf/Shibusen/House{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"cK" = (/turf/Shibusen/House{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"cL" = (/turf/Shibusen/House{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"cM" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"cN" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"cO" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"cP" = (/turf/Shibusen/House{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"cQ" = (/turf/Shibusen/House{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"cR" = (/turf/Shibusen/House{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"cS" = (/turf/Shibusen/House{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"cT" = (/turf/Shibusen/House{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"cU" = (/turf/Shibusen/House{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"cV" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"cW" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"cX" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"cY" = (/turf/Shibusen/House{tag = "icon-1,1"; icon_state = "1,1"},/area)
+"cZ" = (/turf/Shibusen/House{tag = "icon-2,1"; icon_state = "2,1"},/area)
+"da" = (/turf/Shibusen/House{tag = "icon-3,1"; icon_state = "3,1"},/area)
+"db" = (/turf/Shibusen/House{tag = "icon-4,1"; icon_state = "4,1"},/area)
+"dc" = (/turf/Shibusen/House{tag = "icon-5,1"; icon_state = "5,1"},/area)
+"dd" = (/turf/Shibusen/House{tag = "icon-6,1"; icon_state = "6,1"},/area)
+"de" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,1"; icon_state = "7,1"},/area)
+"df" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,1"; icon_state = "8,1"},/area)
+"dg" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"dh" = (/turf/Shibusen/House{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"di" = (/turf/Shibusen/House{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"dj" = (/turf/Shibusen/House{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"dk" = (/turf/Shibusen/House{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"dl" = (/turf/Shibusen/House{tag = "icon-5,0"; icon_state = "5,0"},/turf/Dense,/area)
+"dm" = (/turf/Shibusen/House{tag = "icon-6,0"; icon_state = "6,0"},/turf/Dense,/area)
+"dn" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"do" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,0"; icon_state = "8,0"},/area)
+"dp" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"dq" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"dr" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"ds" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"dt" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"du" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"dv" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"dw" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"dx" = (/turf/Shibusen/path2,/turf/Shibusen/House{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"dy" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,7"; icon_state = "0,7"},/area)
+"dz" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-1,7"; icon_state = "1,7"},/area)
+"dA" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-2,7"; icon_state = "2,7"},/area)
+"dB" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-3,7"; icon_state = "3,7"},/area)
+"dC" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-4,7"; icon_state = "4,7"},/area)
+"dD" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-5,7"; icon_state = "5,7"},/area)
+"dE" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-6,7"; icon_state = "6,7"},/area)
+"dF" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-7,7"; icon_state = "7,7"},/area)
+"dG" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-8,7"; icon_state = "8,7"},/area)
+"dH" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-9,7"; icon_state = "9,7"},/area)
+"dI" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,7"; icon_state = "10,7"},/area)
+"dJ" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,6"; icon_state = "0,6"},/area)
+"dK" = (/turf/Shibusen/Hospital{tag = "icon-1,6"; icon_state = "1,6"},/area)
+"dL" = (/turf/Shibusen/Hospital{tag = "icon-2,6"; icon_state = "2,6"},/area)
+"dM" = (/turf/Shibusen/Hospital{tag = "icon-3,6"; icon_state = "3,6"},/area)
+"dN" = (/turf/Shibusen/Hospital{tag = "icon-4,6"; icon_state = "4,6"},/area)
+"dO" = (/turf/Shibusen/Hospital{tag = "icon-5,6"; icon_state = "5,6"},/area)
+"dP" = (/turf/Shibusen/Hospital{tag = "icon-6,6"; icon_state = "6,6"},/area)
+"dQ" = (/turf/Shibusen/Hospital{tag = "icon-7,6"; icon_state = "7,6"},/area)
+"dR" = (/turf/Shibusen/Hospital{tag = "icon-8,6"; icon_state = "8,6"},/area)
+"dS" = (/turf/Shibusen/Hospital{tag = "icon-9,6"; icon_state = "9,6"},/area)
+"dT" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,6"; icon_state = "10,6"},/area)
+"dU" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,5"; icon_state = "0,5"},/area)
+"dV" = (/turf/Shibusen/Hospital{tag = "icon-1,5"; icon_state = "1,5"},/area)
+"dW" = (/turf/Shibusen/Hospital{tag = "icon-2,5"; icon_state = "2,5"},/area)
+"dX" = (/turf/Shibusen/Hospital{tag = "icon-3,5"; icon_state = "3,5"},/area)
+"dY" = (/turf/Shibusen/Hospital{tag = "icon-4,5"; icon_state = "4,5"},/area)
+"dZ" = (/turf/Shibusen/Hospital{tag = "icon-5,5"; icon_state = "5,5"},/area)
+"ea" = (/turf/Shibusen/Hospital{tag = "icon-6,5"; icon_state = "6,5"},/area)
+"eb" = (/turf/Shibusen/Hospital{tag = "icon-7,5"; icon_state = "7,5"},/area)
+"ec" = (/turf/Shibusen/Hospital{tag = "icon-8,5"; icon_state = "8,5"},/area)
+"ed" = (/turf/Shibusen/Hospital{tag = "icon-9,5"; icon_state = "9,5"},/area)
+"ee" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,5"; icon_state = "10,5"},/area)
+"ef" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,4"; icon_state = "0,4"},/area)
+"eg" = (/turf/Shibusen/Hospital{tag = "icon-1,4"; icon_state = "1,4"},/area)
+"eh" = (/turf/Shibusen/Hospital{tag = "icon-2,4"; icon_state = "2,4"},/area)
+"ei" = (/turf/Shibusen/Hospital{tag = "icon-3,4"; icon_state = "3,4"},/area)
+"ej" = (/turf/Shibusen/Hospital{tag = "icon-4,4"; icon_state = "4,4"},/area)
+"ek" = (/turf/Shibusen/Hospital{tag = "icon-5,4"; icon_state = "5,4"},/area)
+"el" = (/turf/Shibusen/Hospital{tag = "icon-6,4"; icon_state = "6,4"},/area)
+"em" = (/turf/Shibusen/Hospital{tag = "icon-7,4"; icon_state = "7,4"},/area)
+"en" = (/turf/Shibusen/Hospital{tag = "icon-8,4"; icon_state = "8,4"},/area)
+"eo" = (/turf/Shibusen/Hospital{tag = "icon-9,4"; icon_state = "9,4"},/area)
+"ep" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,4"; icon_state = "10,4"},/area)
+"eq" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,3"; icon_state = "0,3"},/area)
+"er" = (/turf/Shibusen/Hospital{tag = "icon-1,3"; icon_state = "1,3"},/area)
+"es" = (/turf/Shibusen/Hospital{tag = "icon-2,3"; icon_state = "2,3"},/area)
+"et" = (/turf/Shibusen/Hospital{tag = "icon-3,3"; icon_state = "3,3"},/area)
+"eu" = (/turf/Shibusen/Hospital{tag = "icon-4,3"; icon_state = "4,3"},/area)
+"ev" = (/turf/Shibusen/Hospital{tag = "icon-5,3"; icon_state = "5,3"},/area)
+"ew" = (/turf/Shibusen/Hospital{tag = "icon-6,3"; icon_state = "6,3"},/area)
+"ex" = (/turf/Shibusen/Hospital{tag = "icon-7,3"; icon_state = "7,3"},/area)
+"ey" = (/turf/Shibusen/Hospital{tag = "icon-8,3"; icon_state = "8,3"},/area)
+"ez" = (/turf/Shibusen/Hospital{tag = "icon-9,3"; icon_state = "9,3"},/area)
+"eA" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,3"; icon_state = "10,3"},/area)
+"eB" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,2"; icon_state = "0,2"},/area)
+"eC" = (/turf/Shibusen/Hospital{tag = "icon-1,2"; icon_state = "1,2"},/area)
+"eD" = (/turf/Shibusen/Hospital{tag = "icon-2,2"; icon_state = "2,2"},/area)
+"eE" = (/turf/Shibusen/Hospital{tag = "icon-3,2"; icon_state = "3,2"},/area)
+"eF" = (/turf/Shibusen/Hospital{tag = "icon-4,2"; icon_state = "4,2"},/area)
+"eG" = (/turf/Shibusen/Hospital{tag = "icon-5,2"; icon_state = "5,2"},/area)
+"eH" = (/turf/Shibusen/Hospital{tag = "icon-6,2"; icon_state = "6,2"},/area)
+"eI" = (/turf/Shibusen/Hospital{tag = "icon-7,2"; icon_state = "7,2"},/area)
+"eJ" = (/turf/Shibusen/Hospital{tag = "icon-8,2"; icon_state = "8,2"},/area)
+"eK" = (/turf/Shibusen/Hospital{tag = "icon-9,2"; icon_state = "9,2"},/area)
+"eL" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,2"; icon_state = "10,2"},/area)
+"eM" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,1"; icon_state = "0,1"},/area)
+"eN" = (/turf/Shibusen/Hospital{tag = "icon-1,1"; icon_state = "1,1"},/area)
+"eO" = (/turf/Shibusen/Hospital{tag = "icon-2,1"; icon_state = "2,1"},/area)
+"eP" = (/turf/Shibusen/Hospital{tag = "icon-3,1"; icon_state = "3,1"},/area)
+"eQ" = (/turf/Shibusen/Hospital{tag = "icon-4,1"; icon_state = "4,1"},/area)
+"eR" = (/turf/Shibusen/Hospital{tag = "icon-5,1"; icon_state = "5,1"},/area)
+"eS" = (/turf/Shibusen/Hospital{tag = "icon-6,1"; icon_state = "6,1"},/area)
+"eT" = (/turf/Shibusen/Hospital{tag = "icon-7,1"; icon_state = "7,1"},/area)
+"eU" = (/turf/Shibusen/Hospital{tag = "icon-8,1"; icon_state = "8,1"},/area)
+"eV" = (/turf/Shibusen/Hospital{tag = "icon-9,1"; icon_state = "9,1"},/area)
+"eW" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,1"; icon_state = "10,1"},/area)
+"eX" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-0,0"; icon_state = "0,0"},/area)
+"eY" = (/turf/Shibusen/Hospital{tag = "icon-1,0"; icon_state = "1,0"},/turf/Dense,/area)
+"eZ" = (/turf/Shibusen/Hospital{tag = "icon-2,0"; icon_state = "2,0"},/turf/Dense,/area)
+"fa" = (/turf/Shibusen/Hospital{tag = "icon-3,0"; icon_state = "3,0"},/turf/Dense,/area)
+"fb" = (/turf/Shibusen/Hospital{tag = "icon-4,0"; icon_state = "4,0"},/turf/Dense,/area)
+"fc" = (/turf/Shibusen/Hospital{tag = "icon-5,0"; icon_state = "5,0"},/turf/teleports/teletohospital,/area)
+"fd" = (/turf/Shibusen/Hospital{tag = "icon-6,0"; icon_state = "6,0"},/turf/Dense,/area)
+"fe" = (/turf/Shibusen/Hospital{tag = "icon-7,0"; icon_state = "7,0"},/turf/Dense,/area)
+"ff" = (/turf/Shibusen/Hospital{tag = "icon-8,0"; icon_state = "8,0"},/turf/Dense,/area)
+"fg" = (/turf/Shibusen/Hospital{tag = "icon-9,0"; icon_state = "9,0"},/turf/Dense,/area)
+"fh" = (/turf/Shibusen/path2,/turf/Shibusen/Hospital{tag = "icon-10,0"; icon_state = "10,0"},/area)
+"fi" = (/mob/Stein,/turf/Shibusen/path2,/area)
+"fj" = (/turf/Shibusen/path2,/turf/teleports/teletooutskirt1,/area)
+"fk" = (/turf/Shibusen/Side_Walk6,/turf/teleports/teletooutskirt1,/area)
+"fl" = (/turf/Shibusen/path,/turf/teleports/teletooutskirt1,/area)
+"fm" = (/turf,/area)
+"fn" = (/turf/Shibusen/wall3,/turf/Shibusen/wall1,/area)
+"fo" = (/turf/Shibusen/wall3,/area)
+"fp" = (/turf/Shibusen/wall3,/turf/Shibusen/wall2,/area)
+"fq" = (/turf/Shibusen/floor,/turf/Shibusen/wall1,/area)
+"fr" = (/turf/Shibusen/floor,/area)
+"fs" = (/turf/Shibusen/floor,/turf/Shibusen/wall2,/area)
+"ft" = (/mob/shinigami3,/turf/Shibusen/floor,/area)
+"fu" = (/mob/shinigami1,/turf/Shibusen/floor,/area)
+"fv" = (/turf/Shibusen/Stairs2,/turf/Shibusen/wall1,/area)
+"fw" = (/turf/Shibusen/Stairs2,/turf/Shibusen/wall2,/area)
+"fx" = (/turf/teleports/telefromhospital,/area)
+"fy" = (/turf/teleports/telefromshibusen,/area)
+"fz" = (/turf/login_stuff/login_click,/area)
+"fA" = (/turf/login_stuff/login_screen1{tag = "icon-0,17"; icon_state = "0,17"},/turf/login_stuff/login_click,/area)
+"fB" = (/turf/login_stuff/login_screen1{tag = "icon-1,17"; icon_state = "1,17"},/turf/login_stuff/login_click,/area)
+"fC" = (/turf/login_stuff/login_screen1{tag = "icon-2,17"; icon_state = "2,17"},/turf/login_stuff/login_click,/area)
+"fD" = (/turf/login_stuff/login_screen1{tag = "icon-3,17"; icon_state = "3,17"},/turf/login_stuff/login_click,/area)
+"fE" = (/turf/login_stuff/login_screen1{tag = "icon-4,17"; icon_state = "4,17"},/turf/login_stuff/login_click,/area)
+"fF" = (/turf/login_stuff/login_screen1{tag = "icon-5,17"; icon_state = "5,17"},/turf/login_stuff/login_click,/area)
+"fG" = (/turf/login_stuff/login_screen1{tag = "icon-6,17"; icon_state = "6,17"},/turf/login_stuff/login_click,/area)
+"fH" = (/turf/login_stuff/login_screen1{tag = "icon-7,17"; icon_state = "7,17"},/turf/login_stuff/login_click,/area)
+"fI" = (/turf/login_stuff/login_screen1{tag = "icon-8,17"; icon_state = "8,17"},/turf/login_stuff/login_click,/area)
+"fJ" = (/turf/login_stuff/login_screen1{tag = "icon-9,17"; icon_state = "9,17"},/turf/login_stuff/login_click,/area)
+"fK" = (/turf/login_stuff/login_screen1{tag = "icon-10,17"; icon_state = "10,17"},/turf/login_stuff/login_click,/area)
+"fL" = (/turf/login_stuff/login_screen1{tag = "icon-11,17"; icon_state = "11,17"},/turf/login_stuff/login_click,/area)
+"fM" = (/turf/login_stuff/login_screen1{tag = "icon-12,17"; icon_state = "12,17"},/turf/login_stuff/login_click,/area)
+"fN" = (/turf/login_stuff/login_screen1{tag = "icon-13,17"; icon_state = "13,17"},/turf/login_stuff/login_click,/area)
+"fO" = (/turf/login_stuff/login_screen1{tag = "icon-14,17"; icon_state = "14,17"},/turf/login_stuff/login_click,/area)
+"fP" = (/turf/login_stuff/login_screen1{tag = "icon-15,17"; icon_state = "15,17"},/turf/login_stuff/login_click,/area)
+"fQ" = (/turf/login_stuff/login_screen1{tag = "icon-16,17"; icon_state = "16,17"},/turf/login_stuff/login_click,/area)
+"fR" = (/turf/login_stuff/login_screen1{tag = "icon-17,17"; icon_state = "17,17"},/turf/login_stuff/login_click,/area)
+"fS" = (/turf/login_stuff/login_screen1{tag = "icon-0,16"; icon_state = "0,16"},/turf/login_stuff/login_click,/area)
+"fT" = (/turf/login_stuff/login_screen1{tag = "icon-1,16"; icon_state = "1,16"},/turf/login_stuff/login_click,/area)
+"fU" = (/turf/login_stuff/login_screen1{tag = "icon-2,16"; icon_state = "2,16"},/turf/login_stuff/login_click,/area)
+"fV" = (/turf/login_stuff/login_screen1{tag = "icon-3,16"; icon_state = "3,16"},/turf/login_stuff/login_click,/area)
+"fW" = (/turf/login_stuff/login_screen1{tag = "icon-4,16"; icon_state = "4,16"},/turf/login_stuff/login_click,/area)
+"fX" = (/turf/login_stuff/login_screen1{tag = "icon-5,16"; icon_state = "5,16"},/turf/login_stuff/login_click,/area)
+"fY" = (/turf/login_stuff/login_screen1{tag = "icon-6,16"; icon_state = "6,16"},/turf/login_stuff/login_click,/area)
+"fZ" = (/turf/login_stuff/login_screen1{tag = "icon-7,16"; icon_state = "7,16"},/turf/login_stuff/login_click,/area)
+"ga" = (/turf/login_stuff/login_screen1{tag = "icon-8,16"; icon_state = "8,16"},/turf/login_stuff/login_click,/area)
+"gb" = (/turf/login_stuff/login_screen1{tag = "icon-9,16"; icon_state = "9,16"},/turf/login_stuff/login_click,/area)
+"gc" = (/turf/login_stuff/login_screen1{tag = "icon-10,16"; icon_state = "10,16"},/turf/login_stuff/login_click,/area)
+"gd" = (/turf/login_stuff/login_screen1{tag = "icon-11,16"; icon_state = "11,16"},/turf/login_stuff/login_click,/area)
+"ge" = (/turf/login_stuff/login_screen1{tag = "icon-12,16"; icon_state = "12,16"},/turf/login_stuff/login_click,/area)
+"gf" = (/turf/login_stuff/login_screen1{tag = "icon-13,16"; icon_state = "13,16"},/turf/login_stuff/login_click,/area)
+"gg" = (/turf/login_stuff/login_screen1{tag = "icon-14,16"; icon_state = "14,16"},/turf/login_stuff/login_click,/area)
+"gh" = (/turf/login_stuff/login_screen1{tag = "icon-15,16"; icon_state = "15,16"},/turf/login_stuff/login_click,/area)
+"gi" = (/turf/login_stuff/login_screen1{tag = "icon-16,16"; icon_state = "16,16"},/turf/login_stuff/login_click,/area)
+"gj" = (/turf/login_stuff/login_screen1{tag = "icon-17,16"; icon_state = "17,16"},/turf/login_stuff/login_click,/area)
+"gk" = (/turf/login_stuff/login_screen1{tag = "icon-0,15"; icon_state = "0,15"},/turf/login_stuff/login_click,/area)
+"gl" = (/turf/login_stuff/login_screen1{tag = "icon-1,15"; icon_state = "1,15"},/turf/login_stuff/login_click,/area)
+"gm" = (/turf/login_stuff/login_screen1{tag = "icon-2,15"; icon_state = "2,15"},/turf/login_stuff/login_click,/area)
+"gn" = (/turf/login_stuff/login_screen1{tag = "icon-3,15"; icon_state = "3,15"},/turf/login_stuff/login_click,/area)
+"go" = (/turf/login_stuff/login_screen1{tag = "icon-4,15"; icon_state = "4,15"},/turf/login_stuff/login_click,/area)
+"gp" = (/turf/login_stuff/login_screen1{tag = "icon-5,15"; icon_state = "5,15"},/turf/login_stuff/login_click,/area)
+"gq" = (/turf/login_stuff/login_screen1{tag = "icon-6,15"; icon_state = "6,15"},/turf/login_stuff/login_click,/area)
+"gr" = (/turf/login_stuff/login_screen1{tag = "icon-7,15"; icon_state = "7,15"},/turf/login_stuff/login_click,/area)
+"gs" = (/turf/login_stuff/login_screen1{tag = "icon-8,15"; icon_state = "8,15"},/turf/login_stuff/login_click,/area)
+"gt" = (/turf/login_stuff/login_screen1{tag = "icon-9,15"; icon_state = "9,15"},/turf/login_stuff/login_click,/area)
+"gu" = (/turf/login_stuff/login_screen1{tag = "icon-10,15"; icon_state = "10,15"},/turf/login_stuff/login_click,/area)
+"gv" = (/turf/login_stuff/login_screen1{tag = "icon-11,15"; icon_state = "11,15"},/turf/login_stuff/login_click,/area)
+"gw" = (/turf/login_stuff/login_screen1{tag = "icon-12,15"; icon_state = "12,15"},/turf/login_stuff/login_click,/area)
+"gx" = (/turf/login_stuff/login_screen1{tag = "icon-13,15"; icon_state = "13,15"},/turf/login_stuff/login_click,/area)
+"gy" = (/turf/login_stuff/login_screen1{tag = "icon-14,15"; icon_state = "14,15"},/turf/login_stuff/login_click,/area)
+"gz" = (/turf/login_stuff/login_screen1{tag = "icon-15,15"; icon_state = "15,15"},/turf/login_stuff/login_click,/area)
+"gA" = (/turf/login_stuff/login_screen1{tag = "icon-16,15"; icon_state = "16,15"},/turf/login_stuff/login_click,/area)
+"gB" = (/turf/login_stuff/login_screen1{tag = "icon-17,15"; icon_state = "17,15"},/turf/login_stuff/login_click,/area)
+"gC" = (/turf/login_stuff/login_screen1{tag = "icon-0,14"; icon_state = "0,14"},/turf/login_stuff/login_click,/area)
+"gD" = (/turf/login_stuff/login_screen1{tag = "icon-1,14"; icon_state = "1,14"},/turf/login_stuff/login_click,/area)
+"gE" = (/turf/login_stuff/login_screen1{tag = "icon-2,14"; icon_state = "2,14"},/turf/login_stuff/login_click,/area)
+"gF" = (/turf/login_stuff/login_screen1{tag = "icon-3,14"; icon_state = "3,14"},/turf/login_stuff/login_click,/area)
+"gG" = (/turf/login_stuff/login_screen1{tag = "icon-4,14"; icon_state = "4,14"},/turf/login_stuff/login_click,/area)
+"gH" = (/turf/login_stuff/login_screen1{tag = "icon-5,14"; icon_state = "5,14"},/turf/login_stuff/login_click,/area)
+"gI" = (/turf/login_stuff/login_screen1{tag = "icon-6,14"; icon_state = "6,14"},/turf/login_stuff/login_click,/area)
+"gJ" = (/turf/login_stuff/login_screen1{tag = "icon-7,14"; icon_state = "7,14"},/turf/login_stuff/login_click,/area)
+"gK" = (/turf/login_stuff/login_screen1{tag = "icon-8,14"; icon_state = "8,14"},/turf/login_stuff/login_click,/area)
+"gL" = (/turf/login_stuff/login_screen1{tag = "icon-9,14"; icon_state = "9,14"},/turf/login_stuff/login_click,/area)
+"gM" = (/turf/login_stuff/login_screen1{tag = "icon-10,14"; icon_state = "10,14"},/turf/login_stuff/login_click,/area)
+"gN" = (/turf/login_stuff/login_screen1{tag = "icon-11,14"; icon_state = "11,14"},/turf/login_stuff/login_click,/area)
+"gO" = (/turf/login_stuff/login_screen1{tag = "icon-12,14"; icon_state = "12,14"},/turf/login_stuff/login_click,/area)
+"gP" = (/turf/login_stuff/login_screen1{tag = "icon-13,14"; icon_state = "13,14"},/turf/login_stuff/login_click,/area)
+"gQ" = (/turf/login_stuff/login_screen1{tag = "icon-14,14"; icon_state = "14,14"},/turf/login_stuff/login_click,/area)
+"gR" = (/turf/login_stuff/login_screen1{tag = "icon-15,14"; icon_state = "15,14"},/turf/login_stuff/login_click,/area)
+"gS" = (/turf/login_stuff/login_screen1{tag = "icon-16,14"; icon_state = "16,14"},/turf/login_stuff/login_click,/area)
+"gT" = (/turf/login_stuff/login_screen1{tag = "icon-17,14"; icon_state = "17,14"},/turf/login_stuff/login_click,/area)
+"gU" = (/turf/login_stuff/login_screen1{tag = "icon-0,13"; icon_state = "0,13"},/turf/login_stuff/login_click,/area)
+"gV" = (/turf/login_stuff/login_screen1{tag = "icon-1,13"; icon_state = "1,13"},/turf/login_stuff/login_click,/area)
+"gW" = (/turf/login_stuff/login_screen1{tag = "icon-2,13"; icon_state = "2,13"},/turf/login_stuff/login_click,/area)
+"gX" = (/turf/login_stuff/login_screen1{tag = "icon-3,13"; icon_state = "3,13"},/turf/login_stuff/login_click,/area)
+"gY" = (/turf/login_stuff/login_screen1{tag = "icon-4,13"; icon_state = "4,13"},/turf/login_stuff/login_click,/area)
+"gZ" = (/turf/login_stuff/login_screen1{tag = "icon-5,13"; icon_state = "5,13"},/turf/login_stuff/login_click,/area)
+"ha" = (/turf/login_stuff/login_screen1{tag = "icon-6,13"; icon_state = "6,13"},/turf/login_stuff/login_click,/area)
+"hb" = (/turf/login_stuff/login_screen1{tag = "icon-7,13"; icon_state = "7,13"},/turf/login_stuff/login_click,/area)
+"hc" = (/turf/login_stuff/login_screen1{tag = "icon-8,13"; icon_state = "8,13"},/turf/login_stuff/login_click,/area)
+"hd" = (/turf/login_stuff/login_screen1{tag = "icon-9,13"; icon_state = "9,13"},/turf/login_stuff/login_click,/area)
+"he" = (/turf/login_stuff/login_screen1{tag = "icon-10,13"; icon_state = "10,13"},/turf/login_stuff/login_click,/area)
+"hf" = (/turf/login_stuff/login_screen1{tag = "icon-11,13"; icon_state = "11,13"},/turf/login_stuff/login_click,/area)
+"hg" = (/turf/login_stuff/login_screen1{tag = "icon-12,13"; icon_state = "12,13"},/turf/login_stuff/login_click,/area)
+"hh" = (/turf/login_stuff/login_screen1{tag = "icon-13,13"; icon_state = "13,13"},/turf/login_stuff/login_click,/area)
+"hi" = (/turf/login_stuff/login_screen1{tag = "icon-14,13"; icon_state = "14,13"},/turf/login_stuff/login_click,/area)
+"hj" = (/turf/login_stuff/login_screen1{tag = "icon-15,13"; icon_state = "15,13"},/turf/login_stuff/login_click,/area)
+"hk" = (/turf/login_stuff/login_screen1{tag = "icon-16,13"; icon_state = "16,13"},/turf/login_stuff/login_click,/area)
+"hl" = (/turf/login_stuff/login_screen1{tag = "icon-17,13"; icon_state = "17,13"},/turf/login_stuff/login_click,/area)
+"hm" = (/turf/login_stuff/login_screen1{tag = "icon-0,12"; icon_state = "0,12"},/turf/login_stuff/login_click,/area)
+"hn" = (/turf/login_stuff/login_screen1{tag = "icon-1,12"; icon_state = "1,12"},/turf/login_stuff/login_click,/area)
+"ho" = (/turf/login_stuff/login_screen1{tag = "icon-2,12"; icon_state = "2,12"},/turf/login_stuff/login_click,/area)
+"hp" = (/turf/login_stuff/login_screen1{tag = "icon-3,12"; icon_state = "3,12"},/turf/login_stuff/login_click,/area)
+"hq" = (/turf/login_stuff/login_screen1{tag = "icon-4,12"; icon_state = "4,12"},/turf/login_stuff/login_click,/area)
+"hr" = (/turf/login_stuff/login_screen1{tag = "icon-5,12"; icon_state = "5,12"},/turf/login_stuff/login_click,/area)
+"hs" = (/turf/login_stuff/login_screen1{tag = "icon-6,12"; icon_state = "6,12"},/turf/login_stuff/login_click,/area)
+"ht" = (/turf/login_stuff/login_screen1{tag = "icon-7,12"; icon_state = "7,12"},/turf/login_stuff/login_click,/area)
+"hu" = (/turf/login_stuff/login_screen1{tag = "icon-8,12"; icon_state = "8,12"},/turf/login_stuff/login_click,/area)
+"hv" = (/turf/login_stuff/login_screen1{tag = "icon-9,12"; icon_state = "9,12"},/turf/login_stuff/login_click,/area)
+"hw" = (/turf/login_stuff/login_screen1{tag = "icon-10,12"; icon_state = "10,12"},/turf/login_stuff/login_click,/area)
+"hx" = (/turf/login_stuff/login_screen1{tag = "icon-11,12"; icon_state = "11,12"},/turf/login_stuff/login_click,/area)
+"hy" = (/turf/login_stuff/login_screen1{tag = "icon-12,12"; icon_state = "12,12"},/turf/login_stuff/login_click,/area)
+"hz" = (/turf/login_stuff/login_screen1{tag = "icon-13,12"; icon_state = "13,12"},/turf/login_stuff/login_click,/area)
+"hA" = (/turf/login_stuff/login_screen1{tag = "icon-14,12"; icon_state = "14,12"},/turf/login_stuff/login_click,/area)
+"hB" = (/turf/login_stuff/login_screen1{tag = "icon-15,12"; icon_state = "15,12"},/turf/login_stuff/login_click,/area)
+"hC" = (/turf/login_stuff/login_screen1{tag = "icon-16,12"; icon_state = "16,12"},/turf/login_stuff/login_click,/area)
+"hD" = (/turf/login_stuff/login_screen1{tag = "icon-17,12"; icon_state = "17,12"},/turf/login_stuff/login_click,/area)
+"hE" = (/turf/login_stuff/login_screen1{tag = "icon-0,11"; icon_state = "0,11"},/turf/login_stuff/login_click,/area)
+"hF" = (/turf/login_stuff/login_screen1{tag = "icon-1,11"; icon_state = "1,11"},/turf/login_stuff/login_click,/area)
+"hG" = (/turf/login_stuff/login_screen1{tag = "icon-2,11"; icon_state = "2,11"},/turf/login_stuff/login_click,/area)
+"hH" = (/turf/login_stuff/login_screen1{tag = "icon-3,11"; icon_state = "3,11"},/turf/login_stuff/login_click,/area)
+"hI" = (/turf/login_stuff/login_screen1{tag = "icon-4,11"; icon_state = "4,11"},/turf/login_stuff/login_click,/area)
+"hJ" = (/turf/login_stuff/login_screen1{tag = "icon-5,11"; icon_state = "5,11"},/turf/login_stuff/login_click,/area)
+"hK" = (/turf/login_stuff/login_screen1{tag = "icon-6,11"; icon_state = "6,11"},/turf/login_stuff/login_click,/area)
+"hL" = (/turf/login_stuff/login_screen1{tag = "icon-7,11"; icon_state = "7,11"},/turf/login_stuff/login_click,/area)
+"hM" = (/turf/login_stuff/login_screen1{tag = "icon-8,11"; icon_state = "8,11"},/turf/login_stuff/login_click,/area)
+"hN" = (/turf/login_stuff/login_screen1{tag = "icon-9,11"; icon_state = "9,11"},/turf/login_stuff/login_click,/area)
+"hO" = (/turf/login_stuff/login_screen1{tag = "icon-10,11"; icon_state = "10,11"},/turf/login_stuff/login_click,/area)
+"hP" = (/turf/login_stuff/login_screen1{tag = "icon-11,11"; icon_state = "11,11"},/turf/login_stuff/login_click,/area)
+"hQ" = (/turf/login_stuff/login_screen1{tag = "icon-12,11"; icon_state = "12,11"},/turf/login_stuff/login_click,/area)
+"hR" = (/turf/login_stuff/login_screen1{tag = "icon-13,11"; icon_state = "13,11"},/turf/login_stuff/login_click,/area)
+"hS" = (/turf/login_stuff/login_screen1{tag = "icon-14,11"; icon_state = "14,11"},/turf/login_stuff/login_click,/area)
+"hT" = (/turf/login_stuff/login_screen1{tag = "icon-15,11"; icon_state = "15,11"},/turf/login_stuff/login_click,/area)
+"hU" = (/turf/login_stuff/login_screen1{tag = "icon-16,11"; icon_state = "16,11"},/turf/login_stuff/login_click,/area)
+"hV" = (/turf/login_stuff/login_screen1{tag = "icon-17,11"; icon_state = "17,11"},/turf/login_stuff/login_click,/area)
+"hW" = (/turf/login_stuff/login_screen1{tag = "icon-0,10"; icon_state = "0,10"},/turf/login_stuff/login_click,/area)
+"hX" = (/turf/login_stuff/login_screen1{tag = "icon-1,10"; icon_state = "1,10"},/turf/login_stuff/login_click,/area)
+"hY" = (/turf/login_stuff/login_screen1{tag = "icon-2,10"; icon_state = "2,10"},/turf/login_stuff/login_click,/area)
+"hZ" = (/turf/login_stuff/login_screen1{tag = "icon-3,10"; icon_state = "3,10"},/turf/login_stuff/login_click,/area)
+"ia" = (/turf/login_stuff/login_screen1{tag = "icon-4,10"; icon_state = "4,10"},/turf/login_stuff/login_click,/area)
+"ib" = (/turf/login_stuff/login_screen1{tag = "icon-5,10"; icon_state = "5,10"},/turf/login_stuff/login_click,/area)
+"ic" = (/turf/login_stuff/login_screen1{tag = "icon-6,10"; icon_state = "6,10"},/turf/login_stuff/login_click,/area)
+"id" = (/turf/login_stuff/login_screen1{tag = "icon-7,10"; icon_state = "7,10"},/turf/login_stuff/login_click,/area)
+"ie" = (/turf/login_stuff/login_screen1{tag = "icon-8,10"; icon_state = "8,10"},/turf/login_stuff/login_click,/area)
+"if" = (/turf/login_stuff/login_screen1{tag = "icon-9,10"; icon_state = "9,10"},/turf/login_stuff/login_click,/area)
+"ig" = (/turf/login_stuff/login_screen1{tag = "icon-10,10"; icon_state = "10,10"},/turf/login_stuff/login_click,/area)
+"ih" = (/turf/login_stuff/login_screen1{tag = "icon-11,10"; icon_state = "11,10"},/turf/login_stuff/login_click,/area)
+"ii" = (/turf/login_stuff/login_screen1{tag = "icon-12,10"; icon_state = "12,10"},/turf/login_stuff/login_click,/area)
+"ij" = (/turf/login_stuff/login_screen1{tag = "icon-13,10"; icon_state = "13,10"},/turf/login_stuff/login_click,/area)
+"ik" = (/turf/login_stuff/login_screen1{tag = "icon-14,10"; icon_state = "14,10"},/turf/login_stuff/login_click,/area)
+"il" = (/turf/login_stuff/login_screen1{tag = "icon-15,10"; icon_state = "15,10"},/turf/login_stuff/login_click,/area)
+"im" = (/turf/login_stuff/login_screen1{tag = "icon-16,10"; icon_state = "16,10"},/turf/login_stuff/login_click,/area)
+"in" = (/turf/login_stuff/login_screen1{tag = "icon-17,10"; icon_state = "17,10"},/turf/login_stuff/login_click,/area)
+"io" = (/turf/login_stuff/login_screen1{tag = "icon-0,9"; icon_state = "0,9"},/turf/login_stuff/login_click,/area)
+"ip" = (/turf/login_stuff/login_screen1{tag = "icon-1,9"; icon_state = "1,9"},/turf/login_stuff/login_click,/area)
+"iq" = (/turf/login_stuff/login_screen1{tag = "icon-2,9"; icon_state = "2,9"},/turf/login_stuff/login_click,/area)
+"ir" = (/turf/login_stuff/login_screen1{tag = "icon-3,9"; icon_state = "3,9"},/turf/login_stuff/login_click,/area)
+"is" = (/turf/login_stuff/login_screen1{tag = "icon-4,9"; icon_state = "4,9"},/turf/login_stuff/login_click,/area)
+"it" = (/turf/login_stuff/login_screen1{tag = "icon-5,9"; icon_state = "5,9"},/turf/login_stuff/login_click,/area)
+"iu" = (/turf/login_stuff/login_screen1{tag = "icon-6,9"; icon_state = "6,9"},/turf/login_stuff/login_click,/area)
+"iv" = (/turf/login_stuff/login_screen1{tag = "icon-7,9"; icon_state = "7,9"},/turf/login_stuff/login_click,/area)
+"iw" = (/turf/login_stuff/login_screen1{tag = "icon-8,9"; icon_state = "8,9"},/turf/login_stuff/login_click,/area)
+"ix" = (/turf/login_stuff/login_screen1{tag = "icon-9,9"; icon_state = "9,9"},/turf/login_stuff/login_click,/area)
+"iy" = (/turf/login_stuff/login_screen1{tag = "icon-10,9"; icon_state = "10,9"},/turf/login_stuff/login_click,/area)
+"iz" = (/turf/login_stuff/login_screen1{tag = "icon-11,9"; icon_state = "11,9"},/turf/login_stuff/login_click,/area)
+"iA" = (/turf/login_stuff/login_screen1{tag = "icon-12,9"; icon_state = "12,9"},/turf/login_stuff/login_click,/area)
+"iB" = (/turf/login_stuff/login_screen1{tag = "icon-13,9"; icon_state = "13,9"},/turf/login_stuff/login_click,/area)
+"iC" = (/turf/login_stuff/login_screen1{tag = "icon-14,9"; icon_state = "14,9"},/turf/login_stuff/login_click,/area)
+"iD" = (/turf/login_stuff/login_screen1{tag = "icon-15,9"; icon_state = "15,9"},/turf/login_stuff/login_click,/area)
+"iE" = (/turf/login_stuff/login_screen1{tag = "icon-16,9"; icon_state = "16,9"},/turf/login_stuff/login_click,/area)
+"iF" = (/turf/login_stuff/login_screen1{tag = "icon-17,9"; icon_state = "17,9"},/turf/login_stuff/login_click,/area)
+"iG" = (/turf/login_stuff/login_screen1{tag = "icon-0,8"; icon_state = "0,8"},/turf/login_stuff/login_click,/area)
+"iH" = (/turf/login_stuff/login_screen1{tag = "icon-1,8"; icon_state = "1,8"},/turf/login_stuff/login_click,/area)
+"iI" = (/turf/login_stuff/login_screen1{tag = "icon-2,8"; icon_state = "2,8"},/turf/login_stuff/login_click,/area)
+"iJ" = (/turf/login_stuff/login_screen1{tag = "icon-3,8"; icon_state = "3,8"},/turf/login_stuff/login_click,/area)
+"iK" = (/turf/login_stuff/login_screen1{tag = "icon-4,8"; icon_state = "4,8"},/turf/login_stuff/login_click,/area)
+"iL" = (/turf/login_stuff/login_screen1{tag = "icon-5,8"; icon_state = "5,8"},/turf/login_stuff/login_click,/area)
+"iM" = (/turf/login_stuff/login_screen1{tag = "icon-6,8"; icon_state = "6,8"},/turf/login_stuff/login_click,/area)
+"iN" = (/turf/login_stuff/login_screen1{tag = "icon-7,8"; icon_state = "7,8"},/turf/login_stuff/login_click,/area)
+"iO" = (/turf/login_stuff/login_screen1{tag = "icon-8,8"; icon_state = "8,8"},/turf/login_stuff/login_click,/area)
+"iP" = (/turf/login_stuff/login_screen1{tag = "icon-9,8"; icon_state = "9,8"},/turf/login_stuff/login_click,/area)
+"iQ" = (/turf/login_stuff/login_screen1{tag = "icon-10,8"; icon_state = "10,8"},/turf/login_stuff/login_click,/area)
+"iR" = (/turf/login_stuff/login_screen1{tag = "icon-11,8"; icon_state = "11,8"},/turf/login_stuff/login_click,/area)
+"iS" = (/turf/login_stuff/login_screen1{tag = "icon-12,8"; icon_state = "12,8"},/turf/login_stuff/login_click,/area)
+"iT" = (/turf/login_stuff/login_screen1{tag = "icon-13,8"; icon_state = "13,8"},/turf/login_stuff/login_click,/area)
+"iU" = (/turf/login_stuff/login_screen1{tag = "icon-14,8"; icon_state = "14,8"},/turf/login_stuff/login_click,/area)
+"iV" = (/turf/login_stuff/login_screen1{tag = "icon-15,8"; icon_state = "15,8"},/turf/login_stuff/login_click,/area)
+"iW" = (/turf/login_stuff/login_screen1{tag = "icon-16,8"; icon_state = "16,8"},/turf/login_stuff/login_click,/area)
+"iX" = (/turf/login_stuff/login_screen1{tag = "icon-17,8"; icon_state = "17,8"},/turf/login_stuff/login_click,/area)
+"iY" = (/turf/login_stuff/login_screen1{tag = "icon-0,7"; icon_state = "0,7"},/turf/login_stuff/login_click,/area)
+"iZ" = (/turf/login_stuff/login_screen1{tag = "icon-1,7"; icon_state = "1,7"},/turf/login_stuff/login_click,/area)
+"ja" = (/turf/login_stuff/login_screen1{tag = "icon-2,7"; icon_state = "2,7"},/turf/login_stuff/login_click,/area)
+"jb" = (/turf/login_stuff/login_screen1{tag = "icon-3,7"; icon_state = "3,7"},/turf/login_stuff/login_click,/area)
+"jc" = (/turf/login_stuff/login_screen1{tag = "icon-4,7"; icon_state = "4,7"},/turf/login_stuff/login_click,/area)
+"jd" = (/turf/login_stuff/login_screen1{tag = "icon-5,7"; icon_state = "5,7"},/turf/login_stuff/login_click,/area)
+"je" = (/turf/login_stuff/login_screen1{tag = "icon-6,7"; icon_state = "6,7"},/turf/login_stuff/login_click,/area)
+"jf" = (/turf/login_stuff/login_screen1{tag = "icon-7,7"; icon_state = "7,7"},/turf/login_stuff/login_click,/area)
+"jg" = (/turf/login_stuff/login_screen1{tag = "icon-8,7"; icon_state = "8,7"},/turf/login_stuff/login_click,/area)
+"jh" = (/turf/login_stuff/login_screen1{tag = "icon-9,7"; icon_state = "9,7"},/turf/login_stuff/login_click,/area)
+"ji" = (/turf/login_stuff/login_screen1{tag = "icon-10,7"; icon_state = "10,7"},/turf/login_stuff/login_click,/area)
+"jj" = (/turf/login_stuff/login_screen1{tag = "icon-11,7"; icon_state = "11,7"},/turf/login_stuff/login_click,/area)
+"jk" = (/turf/login_stuff/login_screen1{tag = "icon-12,7"; icon_state = "12,7"},/turf/login_stuff/login_click,/area)
+"jl" = (/turf/login_stuff/login_screen1{tag = "icon-13,7"; icon_state = "13,7"},/turf/login_stuff/login_click,/area)
+"jm" = (/turf/login_stuff/login_screen1{tag = "icon-14,7"; icon_state = "14,7"},/turf/login_stuff/login_click,/area)
+"jn" = (/turf/login_stuff/login_screen1{tag = "icon-15,7"; icon_state = "15,7"},/turf/login_stuff/login_click,/area)
+"jo" = (/turf/login_stuff/login_screen1{tag = "icon-16,7"; icon_state = "16,7"},/turf/login_stuff/login_click,/area)
+"jp" = (/turf/login_stuff/login_screen1{tag = "icon-17,7"; icon_state = "17,7"},/turf/login_stuff/login_click,/area)
+"jq" = (/turf/login_stuff/login_screen1{tag = "icon-0,6"; icon_state = "0,6"},/turf/login_stuff/login_click,/area)
+"jr" = (/turf/login_stuff/login_screen1{tag = "icon-1,6"; icon_state = "1,6"},/turf/login_stuff/login_click,/area)
+"js" = (/turf/login_stuff/login_screen1{tag = "icon-2,6"; icon_state = "2,6"},/turf/login_stuff/login_click,/area)
+"jt" = (/turf/login_stuff/login_screen1{tag = "icon-3,6"; icon_state = "3,6"},/turf/login_stuff/login_click,/area)
+"ju" = (/turf/login_stuff/login_screen1{tag = "icon-4,6"; icon_state = "4,6"},/turf/login_stuff/login_click,/area)
+"jv" = (/turf/login_stuff/login_screen1{tag = "icon-5,6"; icon_state = "5,6"},/turf/login_stuff/login_click,/area)
+"jw" = (/turf/login_stuff/login_screen1{tag = "icon-6,6"; icon_state = "6,6"},/turf/login_stuff/login_click,/area)
+"jx" = (/turf/login_stuff/login_screen1{tag = "icon-7,6"; icon_state = "7,6"},/turf/login_stuff/login_click,/area)
+"jy" = (/turf/login_stuff/login_screen1{tag = "icon-8,6"; icon_state = "8,6"},/turf/login_stuff/login_click,/area)
+"jz" = (/turf/login_stuff/login_screen1{tag = "icon-9,6"; icon_state = "9,6"},/turf/login_stuff/login_click,/area)
+"jA" = (/turf/login_stuff/login_screen1{tag = "icon-10,6"; icon_state = "10,6"},/turf/login_stuff/login_click,/area)
+"jB" = (/turf/login_stuff/login_screen1{tag = "icon-11,6"; icon_state = "11,6"},/turf/login_stuff/login_click,/area)
+"jC" = (/turf/login_stuff/login_screen1{tag = "icon-12,6"; icon_state = "12,6"},/turf/login_stuff/login_click,/area)
+"jD" = (/turf/login_stuff/login_screen1{tag = "icon-13,6"; icon_state = "13,6"},/turf/login_stuff/login_click,/area)
+"jE" = (/turf/login_stuff/login_screen1{tag = "icon-14,6"; icon_state = "14,6"},/turf/login_stuff/login_click,/area)
+"jF" = (/turf/login_stuff/login_screen1{tag = "icon-15,6"; icon_state = "15,6"},/turf/login_stuff/login_click,/area)
+"jG" = (/turf/login_stuff/login_screen1{tag = "icon-16,6"; icon_state = "16,6"},/turf/login_stuff/login_click,/area)
+"jH" = (/turf/login_stuff/login_screen1{tag = "icon-17,6"; icon_state = "17,6"},/turf/login_stuff/login_click,/area)
+"jI" = (/turf/login_stuff/login_screen1{tag = "icon-0,5"; icon_state = "0,5"},/turf/login_stuff/login_click,/area)
+"jJ" = (/turf/login_stuff/login_screen1{tag = "icon-1,5"; icon_state = "1,5"},/turf/login_stuff/login_click,/area)
+"jK" = (/turf/login_stuff/login_screen1{tag = "icon-2,5"; icon_state = "2,5"},/turf/login_stuff/login_click,/area)
+"jL" = (/turf/login_stuff/login_screen1{tag = "icon-3,5"; icon_state = "3,5"},/turf/login_stuff/login_click,/area)
+"jM" = (/turf/login_stuff/login_screen1{tag = "icon-4,5"; icon_state = "4,5"},/turf/login_stuff/login_click,/area)
+"jN" = (/turf/login_stuff/login_screen1{tag = "icon-5,5"; icon_state = "5,5"},/turf/login_stuff/login_click,/area)
+"jO" = (/turf/login_stuff/login_screen1{tag = "icon-6,5"; icon_state = "6,5"},/turf/login_stuff/login_click,/area)
+"jP" = (/turf/login_stuff/login_screen1{tag = "icon-7,5"; icon_state = "7,5"},/turf/login_stuff/login_click,/area)
+"jQ" = (/turf/login_stuff/login_screen1{tag = "icon-8,5"; icon_state = "8,5"},/turf/login_stuff/login_click,/area)
+"jR" = (/turf/login_stuff/login_screen1{tag = "icon-9,5"; icon_state = "9,5"},/turf/login_stuff/login_click,/area)
+"jS" = (/turf/login_stuff/login_screen1{tag = "icon-10,5"; icon_state = "10,5"},/turf/login_stuff/login_click,/area)
+"jT" = (/turf/login_stuff/login_screen1{tag = "icon-11,5"; icon_state = "11,5"},/turf/login_stuff/login_click,/area)
+"jU" = (/turf/login_stuff/login_screen1{tag = "icon-12,5"; icon_state = "12,5"},/turf/login_stuff/login_click,/area)
+"jV" = (/turf/login_stuff/login_screen1{tag = "icon-13,5"; icon_state = "13,5"},/turf/login_stuff/login_click,/area)
+"jW" = (/turf/login_stuff/login_screen1{tag = "icon-14,5"; icon_state = "14,5"},/turf/login_stuff/login_click,/area)
+"jX" = (/turf/login_stuff/login_screen1{tag = "icon-15,5"; icon_state = "15,5"},/turf/login_stuff/login_click,/area)
+"jY" = (/turf/login_stuff/login_screen1{tag = "icon-16,5"; icon_state = "16,5"},/turf/login_stuff/login_click,/area)
+"jZ" = (/turf/login_stuff/login_screen1{tag = "icon-17,5"; icon_state = "17,5"},/turf/login_stuff/login_click,/area)
+"ka" = (/turf/login_stuff/login_screen1{tag = "icon-0,4"; icon_state = "0,4"},/turf/login_stuff/login_click,/area)
+"kb" = (/turf/login_stuff/login_screen1{tag = "icon-1,4"; icon_state = "1,4"},/turf/login_stuff/login_click,/area)
+"kc" = (/turf/login_stuff/login_screen1{tag = "icon-2,4"; icon_state = "2,4"},/turf/login_stuff/login_click,/area)
+"kd" = (/turf/login_stuff/login_screen1{tag = "icon-3,4"; icon_state = "3,4"},/turf/login_stuff/login_click,/area)
+"ke" = (/turf/login_stuff/login_screen1{tag = "icon-4,4"; icon_state = "4,4"},/turf/login_stuff/login_click,/area)
+"kf" = (/turf/login_stuff/login_screen1{tag = "icon-5,4"; icon_state = "5,4"},/turf/login_stuff/login_click,/area)
+"kg" = (/turf/login_stuff/login_screen1{tag = "icon-6,4"; icon_state = "6,4"},/turf/login_stuff/login_click,/area)
+"kh" = (/turf/login_stuff/login_screen1{tag = "icon-7,4"; icon_state = "7,4"},/turf/login_stuff/login_click,/area)
+"ki" = (/turf/login_stuff/login_screen1{tag = "icon-8,4"; icon_state = "8,4"},/turf/login_stuff/login_click,/area)
+"kj" = (/turf/login_stuff/login_screen1{tag = "icon-9,4"; icon_state = "9,4"},/turf/login_stuff/login_click,/area)
+"kk" = (/turf/login_stuff/login_screen1{tag = "icon-10,4"; icon_state = "10,4"},/turf/login_stuff/login_click,/area)
+"kl" = (/turf/login_stuff/login_screen1{tag = "icon-11,4"; icon_state = "11,4"},/turf/login_stuff/login_click,/area)
+"km" = (/turf/login_stuff/login_screen1{tag = "icon-12,4"; icon_state = "12,4"},/turf/login_stuff/login_click,/area)
+"kn" = (/turf/login_stuff/login_screen1{tag = "icon-13,4"; icon_state = "13,4"},/turf/login_stuff/login_click,/area)
+"ko" = (/turf/login_stuff/login_screen1{tag = "icon-14,4"; icon_state = "14,4"},/turf/login_stuff/login_click,/area)
+"kp" = (/turf/login_stuff/login_screen1{tag = "icon-15,4"; icon_state = "15,4"},/turf/login_stuff/login_click,/area)
+"kq" = (/turf/login_stuff/login_screen1{tag = "icon-16,4"; icon_state = "16,4"},/turf/login_stuff/login_click,/area)
+"kr" = (/turf/login_stuff/login_screen1{tag = "icon-17,4"; icon_state = "17,4"},/turf/login_stuff/login_click,/area)
+"ks" = (/turf/login_stuff/login_screen1{tag = "icon-0,3"; icon_state = "0,3"},/turf/login_stuff/login_click,/area)
+"kt" = (/turf/login_stuff/login_screen1{tag = "icon-1,3"; icon_state = "1,3"},/turf/login_stuff/login_click,/area)
+"ku" = (/turf/login_stuff/login_screen1{tag = "icon-2,3"; icon_state = "2,3"},/turf/login_stuff/login_click,/area)
+"kv" = (/turf/login_stuff/login_screen1{tag = "icon-3,3"; icon_state = "3,3"},/turf/login_stuff/login_click,/area)
+"kw" = (/turf/login_stuff/login_screen1{tag = "icon-4,3"; icon_state = "4,3"},/turf/login_stuff/login_click,/area)
+"kx" = (/turf/login_stuff/login_screen1{tag = "icon-5,3"; icon_state = "5,3"},/turf/login_stuff/login_click,/area)
+"ky" = (/turf/login_stuff/login_screen1{tag = "icon-6,3"; icon_state = "6,3"},/turf/login_stuff/login_click,/area)
+"kz" = (/turf/login_stuff/login_screen1{tag = "icon-7,3"; icon_state = "7,3"},/turf/login_stuff/login_click,/area)
+"kA" = (/turf/login_stuff/login_screen1{tag = "icon-8,3"; icon_state = "8,3"},/turf/login_stuff/login_click,/area)
+"kB" = (/turf/login_stuff/login_screen1{tag = "icon-9,3"; icon_state = "9,3"},/turf/login_stuff/login_click,/area)
+"kC" = (/turf/login_stuff/login_screen1{tag = "icon-10,3"; icon_state = "10,3"},/turf/login_stuff/login_click,/area)
+"kD" = (/turf/login_stuff/login_screen1{tag = "icon-11,3"; icon_state = "11,3"},/turf/login_stuff/login_click,/area)
+"kE" = (/turf/login_stuff/login_screen1{tag = "icon-12,3"; icon_state = "12,3"},/turf/login_stuff/login_click,/area)
+"kF" = (/turf/login_stuff/login_screen1{tag = "icon-13,3"; icon_state = "13,3"},/turf/login_stuff/login_click,/area)
+"kG" = (/turf/login_stuff/login_screen1{tag = "icon-14,3"; icon_state = "14,3"},/turf/login_stuff/login_click,/area)
+"kH" = (/turf/login_stuff/login_screen1{tag = "icon-15,3"; icon_state = "15,3"},/turf/login_stuff/login_click,/area)
+"kI" = (/turf/login_stuff/login_screen1{tag = "icon-16,3"; icon_state = "16,3"},/turf/login_stuff/login_click,/area)
+"kJ" = (/turf/login_stuff/login_screen1{tag = "icon-17,3"; icon_state = "17,3"},/turf/login_stuff/login_click,/area)
+"kK" = (/turf/login_stuff/login_screen1{tag = "icon-0,2"; icon_state = "0,2"},/turf/login_stuff/login_click,/area)
+"kL" = (/turf/login_stuff/login_screen1{tag = "icon-1,2"; icon_state = "1,2"},/turf/login_stuff/login_click,/area)
+"kM" = (/turf/login_stuff/login_screen1{tag = "icon-2,2"; icon_state = "2,2"},/turf/login_stuff/login_click,/area)
+"kN" = (/turf/login_stuff/login_screen1{tag = "icon-3,2"; icon_state = "3,2"},/turf/login_stuff/login_click,/area)
+"kO" = (/turf/login_stuff/login_screen1{tag = "icon-4,2"; icon_state = "4,2"},/turf/login_stuff/login_click,/area)
+"kP" = (/turf/login_stuff/login_screen1{tag = "icon-5,2"; icon_state = "5,2"},/turf/login_stuff/login_click,/area)
+"kQ" = (/turf/login_stuff/login_screen1{tag = "icon-6,2"; icon_state = "6,2"},/turf/login_stuff/login_click,/area)
+"kR" = (/turf/login_stuff/login_screen1{tag = "icon-7,2"; icon_state = "7,2"},/turf/login_stuff/login_click,/area)
+"kS" = (/turf/login_stuff/login_screen1{tag = "icon-8,2"; icon_state = "8,2"},/turf/login_stuff/login_click,/area)
+"kT" = (/turf/login_stuff/login_screen1{tag = "icon-9,2"; icon_state = "9,2"},/turf/login_stuff/login_click,/area)
+"kU" = (/turf/login_stuff/login_screen1{tag = "icon-10,2"; icon_state = "10,2"},/turf/login_stuff/login_click,/area)
+"kV" = (/turf/login_stuff/login_screen1{tag = "icon-11,2"; icon_state = "11,2"},/turf/login_stuff/login_click,/area)
+"kW" = (/turf/login_stuff/login_screen1{tag = "icon-12,2"; icon_state = "12,2"},/turf/login_stuff/login_click,/area)
+"kX" = (/turf/login_stuff/login_screen1{tag = "icon-13,2"; icon_state = "13,2"},/turf/login_stuff/login_click,/area)
+"kY" = (/turf/login_stuff/login_screen1{tag = "icon-14,2"; icon_state = "14,2"},/turf/login_stuff/login_click,/area)
+"kZ" = (/turf/login_stuff/login_screen1{tag = "icon-15,2"; icon_state = "15,2"},/turf/login_stuff/login_click,/area)
+"la" = (/turf/login_stuff/login_screen1{tag = "icon-16,2"; icon_state = "16,2"},/turf/login_stuff/login_click,/area)
+"lb" = (/turf/login_stuff/login_screen1{tag = "icon-17,2"; icon_state = "17,2"},/turf/login_stuff/login_click,/area)
+"lc" = (/turf/login_stuff/login_screen1{tag = "icon-0,1"; icon_state = "0,1"},/turf/login_stuff/login_click,/area)
+"ld" = (/turf/login_stuff/login_screen1{tag = "icon-1,1"; icon_state = "1,1"},/turf/login_stuff/login_click,/area)
+"le" = (/turf/login_stuff/login_screen1{tag = "icon-2,1"; icon_state = "2,1"},/turf/login_stuff/login_click,/area)
+"lf" = (/turf/login_stuff/login_screen1{tag = "icon-3,1"; icon_state = "3,1"},/turf/login_stuff/login_click,/area)
+"lg" = (/turf/login_stuff/login_screen1{tag = "icon-4,1"; icon_state = "4,1"},/turf/login_stuff/login_click,/area)
+"lh" = (/turf/login_stuff/login_screen1{tag = "icon-5,1"; icon_state = "5,1"},/turf/login_stuff/login_click,/area)
+"li" = (/turf/login_stuff/login_screen1{tag = "icon-6,1"; icon_state = "6,1"},/turf/login_stuff/login_click,/area)
+"lj" = (/turf/login_stuff/login_screen1{tag = "icon-7,1"; icon_state = "7,1"},/turf/login_stuff/login_click,/area)
+"lk" = (/turf/login_stuff/login_screen1{tag = "icon-8,1"; icon_state = "8,1"},/turf/login_stuff/login_click,/area)
+"ll" = (/turf/login_stuff/login_screen1{tag = "icon-9,1"; icon_state = "9,1"},/turf/login_stuff/login_click,/area)
+"lm" = (/turf/login_stuff/login_screen1{tag = "icon-10,1"; icon_state = "10,1"},/turf/login_stuff/login_click,/area)
+"ln" = (/turf/login_stuff/login_screen1{tag = "icon-11,1"; icon_state = "11,1"},/turf/login_stuff/login_click,/area)
+"lo" = (/turf/login_stuff/login_screen1{tag = "icon-12,1"; icon_state = "12,1"},/turf/login_stuff/login_click,/area)
+"lp" = (/turf/login_stuff/login_screen1{tag = "icon-13,1"; icon_state = "13,1"},/turf/login_stuff/login_click,/area)
+"lq" = (/turf/login_stuff/login_screen1{tag = "icon-14,1"; icon_state = "14,1"},/turf/login_stuff/login_click,/area)
+"lr" = (/turf/login_stuff/login_screen1{tag = "icon-15,1"; icon_state = "15,1"},/turf/login_stuff/login_click,/area)
+"ls" = (/turf/login_stuff/login_screen1{tag = "icon-16,1"; icon_state = "16,1"},/turf/login_stuff/login_click,/area)
+"lt" = (/turf/login_stuff/login_screen1{tag = "icon-17,1"; icon_state = "17,1"},/turf/login_stuff/login_click,/area)
+"lu" = (/turf/login_stuff/login_screen1{tag = "icon-0,0"; icon_state = "0,0"},/turf/login_stuff/login_click,/area)
+"lv" = (/turf/login_stuff/login_screen1{tag = "icon-1,0"; icon_state = "1,0"},/turf/login_stuff/login_click,/area)
+"lw" = (/turf/login_stuff/login_screen1{tag = "icon-2,0"; icon_state = "2,0"},/turf/login_stuff/login_click,/area)
+"lx" = (/turf/login_stuff/login_screen1{tag = "icon-3,0"; icon_state = "3,0"},/turf/login_stuff/login_click,/area)
+"ly" = (/turf/login_stuff/login_screen1{tag = "icon-4,0"; icon_state = "4,0"},/turf/login_stuff/login_click,/area)
+"lz" = (/turf/login_stuff/login_screen1{tag = "icon-5,0"; icon_state = "5,0"},/turf/login_stuff/login_click,/area)
+"lA" = (/turf/login_stuff/login_screen1{tag = "icon-6,0"; icon_state = "6,0"},/turf/login_stuff/login_click,/area)
+"lB" = (/turf/login_stuff/login_screen1{tag = "icon-7,0"; icon_state = "7,0"},/turf/login_stuff/login_click,/area)
+"lC" = (/turf/login_stuff/login_screen1{tag = "icon-8,0"; icon_state = "8,0"},/turf/login_stuff/login_click,/area)
+"lD" = (/turf/login_stuff/login_screen1{tag = "icon-9,0"; icon_state = "9,0"},/turf/login_stuff/login_click,/area)
+"lE" = (/turf/login_stuff/login_screen1{tag = "icon-10,0"; icon_state = "10,0"},/turf/login_stuff/login_click,/area)
+"lF" = (/turf/login_stuff/login_screen1{tag = "icon-11,0"; icon_state = "11,0"},/turf/login_stuff/login_click,/area)
+"lG" = (/turf/login_stuff/login_screen1{tag = "icon-12,0"; icon_state = "12,0"},/turf/login_stuff/login_click,/area)
+"lH" = (/turf/login_stuff/login_screen1{tag = "icon-13,0"; icon_state = "13,0"},/turf/login_stuff/login_click,/area)
+"lI" = (/turf/login_stuff/login_screen1{tag = "icon-14,0"; icon_state = "14,0"},/turf/login_stuff/login_click,/area)
+"lJ" = (/turf/login_stuff/login_screen1{tag = "icon-15,0"; icon_state = "15,0"},/turf/login_stuff/login_click,/area)
+"lK" = (/turf/login_stuff/login_screen1{tag = "icon-16,0"; icon_state = "16,0"},/turf/login_stuff/login_click,/area)
+"lL" = (/turf/login_stuff/login_screen1{tag = "icon-17,0"; icon_state = "17,0"},/turf/login_stuff/login_click,/area)
+"lM" = (/turf/sand,/turf/teleports/telefromoutskirt1,/area)
+"lN" = (/turf/spath,/turf/teleports/telefromoutskirt1,/area)
+"lO" = (/turf/spath,/area)
+"lP" = (/turf/sand,/turf/cliff1,/turf/cliff3,/area)
+"lQ" = (/turf/sand,/turf/cliff3,/area)
+"lR" = (/turf/sand,/turf/cliff2,/turf/cliff3,/area)
+"lS" = (/turf/sand,/turf/cliff1,/area)
+"lT" = (/turf/sand,/turf/cliff2,/area)
+"lU" = (/turf/sstairs,/area)
+"lV" = (/turf/Darkness,/turf/teleports/teletocave1,/area)
+"lW" = (/turf/sand,/turf/cliff3,/turf/cliff1,/turf/cliff3,/area)
+"lX" = (/turf/sand,/turf/cliff3,/turf/cliff2,/turf/cliff3,/area)
+"lY" = (/turf/sand,/turf/cliff3,/turf/cliff1,/area)
+"lZ" = (/turf/sand,/turf/cliff3,/turf/cliff2,/area)
+"ma" = (/turf/Darkness,/turf/teleports/teletocave2,/area)
+"mb" = (/turf/grass3,/area)
+"mc" = (/turf/grass,/area)
+"md" = (/turf/grass2,/area)
+"me" = (/turf/grass4,/area)
+"mf" = (/turf/water1,/area)
+"mg" = (/turf/water4,/area)
+"mh" = (/turf/water,/area)
+"mi" = (/turf/water2,/area)
+"mj" = (/turf/grass1,/area)
+"mk" = (/turf/water3,/area)
+"ml" = (/mob/souless/W_Goon1,/turf/sand,/area)
+"mm" = (/turf/sstairs,/turf/teleports/telefromcave1,/area)
+"mn" = (/turf/sstairs,/turf/teleports/telefromcave2,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababacadaeafagahaiajakalamanabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaoapaqarasatauavawaxayazabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaAaBaCaDaEaFaGaHaIaJaKaLabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaMaNaOaPaQaRaSaTaUaVaWaXabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababaYaZbabbbcbdbebfbgbhbibjabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababbkblbmbnbobpbqbrbsbtbubvabababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababbwbxbybzbAbBbCbDbEbFbGbHabababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababbIbJbKbLbMbNbObPbQbRbSbTabababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbVbVbVbVbVbVbVbVbVbVbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbWbWbWbWbWbWbWbWbWbWbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbU
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababababababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbZbYababababababababcacbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbZcccdababababcacccbbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmbYababababbYbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmbX
+bXbXbXbXbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvbYababababbYbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvbX
+bXbXbXbXbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEbYababababbYbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEbX
+bXbXbXbXbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNbYababababbYbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNbX
+bXbXbXbXbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWbYababababbYbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWbX
+bXbXbXbXbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfbYababababbYbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfbX
+bXbXbXbXbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndobYababababbYbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndobX
+bXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbYababababbYbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbYababababbYbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXcacccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbababababbZcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccdbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbZcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccdababababcacccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+bXbXdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdydzdAdBdCdDdEdFdGdHdIbXbYababababbYbXdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxbX
+bXbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmdJdKdLdMdNdOdPdQdRdSdTbXbYababababbYbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmbX
+bXbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvdUdVdWdXdYdZeaebecedeebXbYababababbYbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvbX
+bXbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEefegeheiejekelemeneoepbXbYababababbYbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEbX
+bXbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNeqereseteuevewexeyezeAbXbYababababbYbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNbX
+bXbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWeBeCeDeEeFeGeHeIeJeKeLbXbYababababbYbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWbX
+bXbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfeMeNeOePeQeReSeTeUeVeWbXbYababababbYbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfbX
+bXbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndoeXeYeZfafbfcfdfefffgfhbXbYababababbYbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndobX
+bXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbYababababbYbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbYababababbYbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbXbXbXbXabbXbXbXbXbX
+bXbXcacccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbababababbZcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccdbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbYabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababbYbXbX
+bXbXbZcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccdababababcacccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxdpdqdrdsdtdudvdwdxbX
+bXbXbXbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmbXbYababababbYbXcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmcecfcgchcicjckclcmbX
+bXbXbXbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvbXbYababababbYbXcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvcncocpcqcrcsctcucvbX
+bXbXbXbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEbXbYababababbYbXcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEcwcxcyczcAcBcCcDcEbX
+bXbXbXbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNbXbYababababbYbXcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNcFcGcHcIcJcKcLcMcNbX
+bXbXbXbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWbXbYababababbYbXcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWcOcPcQcRcScTcUcVcWbX
+bXbXbXbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfbXbYababababbYbXcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfcXcYcZdadbdcdddedfbX
+bXbXbXbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndobXbYababababbYbXdgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndodgdhdidjdkdldmdndobX
+bXbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbYababababbYbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbX
+bXbXbXbXbXfibXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbYababababbYbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbXbXbXabababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababbYababababbYababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababbYababababbYababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXababababababababababababababababababababababababababababababababababbYababababbYababababababababababababababababababababababababababababababababababbXbXbXbX
+bXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbYababababbYbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbXbX
+fjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfkflflflflfkfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfjfj
+"}
+
+(1,1,2) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfnfofofofofofofofofofofofofofpfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrftfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfufrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfofofofofofrfrfrfrfrfofofofofofmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfnfofofofofofofofofofpfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfrfrfrfrfrfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfvbVbVbVfwfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfofqfrfrfrfrfrfrfrfsfofmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfofofofxfxfxfofofofmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfofofofofofofofofofofofofofofofofofofofpfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfofofofofofofofofqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfnfofofofofofofofofofofpfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfsfofofofofofofofofqfrfrfrfsfmfmfmfmfmfmfmfmfofofofofofofofofofofofofm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfofofofofofofofofofofofofofofofofofofofofqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfqfrfrfrfsfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfofyfyfyfofmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fzfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fAfBfCfDfEfFfGfHfIfJfKfLfMfNfOfPfQfRfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fSfTfUfVfWfXfYfZgagbgcgdgegfggghgigjfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+gkglgmgngogpgqgrgsgtgugvgwgxgygzgAgBfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+gCgDgEgFgGgHgIgJgKgLgMgNgOgPgQgRgSgTfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+gUgVgWgXgYgZhahbhchdhehfhghhhihjhkhlfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+hmhnhohphqhrhshthuhvhwhxhyhzhAhBhChDfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+hEhFhGhHhIhJhKhLhMhNhOhPhQhRhShThUhVfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+hWhXhYhZiaibicidieifigihiiijikiliminfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+ioipiqirisitiuiviwixiyiziAiBiCiDiEiFfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+iGiHiIiJiKiLiMiNiOiPiQiRiSiTiUiViWiXfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+iYiZjajbjcjdjejfjgjhjijjjkjljmjnjojpfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+jqjrjsjtjujvjwjxjyjzjAjBjCjDjEjFjGjHfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+jIjJjKjLjMjNjOjPjQjRjSjTjUjVjWjXjYjZfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+kakbkckdkekfkgkhkikjkkklkmknkokpkqkrfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+ksktkukvkwkxkykzkAkBkCkDkEkFkGkHkIkJfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+kKkLkMkNkOkPkQkRkSkTkUkVkWkXkYkZlalbfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+lcldlelflglhliljlklllmlnlolplqlrlsltfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+lulvlwlxlylzlAlBlClDlElFlGlHlIlJlKlLfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
+
+(1,1,3) = {"
+lMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlNlNlNlNlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlMlM
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalPlQlQlQlQlQlQlQlQlRaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUlUlUbUbUbUbUlUlUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalPlQlQlQlQlQlQlQbUlUlUbUbUbUbUlUlUbUlQlQlQlQlQlQlQlQlRaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaabUlUlUbUlVlVbUlUlUbUaaaaaaaaaaaaaaaalTaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalWlQlQlSaaaaaaaaaaaaaabUlUlUbUlVlVbUlUlUbUaaaaaaaaaaaaaaaalTlQlRaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaalTaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaalTaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaabUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaabUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalPlQlSaaaabUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUaalTlQlXaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaalSaaaabUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUaalTaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaabUbUbUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUlUlUlUlUlUlUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalPlQlQlQlQlQlQlQlQlRaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalWlQlQlQlQlQlQlYaaaaaaaaaaaaaaaalZlQlQlQlQlQlQlRaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaalSaaaaaaaaaaaaaaaalTaaaaaaaaaaaalTaa
+lOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaabUlUlUbUbUbUbUlUlUbUaaaaaaaaaaaalTaa
+lOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaabUlUlUbUbUbUbUlUlUbUaaaaaaaaaaaalTaa
+lOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaabUlUlUbUmamabUlUlUbUaaaaaaaaaaaalTaa
+lOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaabUlUlUbUmamabUlUlUbUaaaaaaaaaaaalTaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalSaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalTaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUaa
+aaaaaaaaaaaaaaaambmbmbmbmbmbmbmbmbmbmbaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUaa
+aaaaaambmbmbmbmbmcmcmcmcmcmcmcmcmcmcmcmbmbmbmbaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUaa
+aaaamdmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaa
+aaaamdmcmcmcaamfmfmfmfmfmfmfmfmfmfmfmfmfaamcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUbUbUbUbUbUbUbUbUaa
+aaaamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUaa
+aaaamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUlUlUlUlUbUbUbUbUbUbUbUbUbUbUaa
+aaaamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaa
+aamdmcmcmcaamgmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOlOaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcaamgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmiaamcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmhmimcmcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmiaamcmcmcmeaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmiaamcmcmeaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmgmhmhmhmhmhmhmhmhmhmhmhmhmhmiaamcmcmeaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcaamgmhmhmhmhmhmhmhmhmhmhmhmiaamcmcmcmeaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmiaamcmcmcmcmeaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmcmgmhmhmhmhmhmhmhmhmhmhmimcmcmcmcmjaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aamdmcmcmcaamkmkmkmkmkmkmkmkmkmkaamcmcmcmjaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaamdmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmeaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaamdmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmcmeaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaamjmjmjmjmjmjmjmjmjmjmjmjmjmjmjmjaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalOlOlOlOaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,4) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmbUbUlOlOlOlObUbUfmfmfmfmfmfmfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmbUbUlOlOlOlObUbUfmfmfmfmfmfmfm
+aamlaaaaaabUbUaaaaaaaaaaaaaaaamlaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmbUbUmmmmmmmmbUbUfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaamlaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaamlbUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaamlaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+mlaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaamlaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaamlaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaabUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaamlaabUaaaabUaaaamlaaaabUbUfmfmfmfmfmfmfmbUbUaabUaaaaaaaaaamlaaaaaaaaaaaaaabUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaabUbUbUbUaaaaaaaaaaaaaaaabUaaaaaaaamlaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaabUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaabUbUbUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUbUbUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaabUaabUbUbUbUbUbUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaamlaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaamlaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamlaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
+
+(1,1,5) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUfmfmfmfmfmfmfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmbUbUlOlOlOlObUbUfmfmfmfmfmfmfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmbUbUlOlOlOlObUbUfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaamlaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmbUbUmnmnmnmnbUbUfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmbUbUbUbUbUbUbUbUfmfmfmfmfmfmfm
+aamlaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaaaaaaaaaamlaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaamlaabUbUaaaaaaaaaaaaaaaaaamlbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+aaaaaaaaaabUbUaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaabUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+bUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaaaabUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaamlaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaamlaaaaaabUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaabUbUaaaaaaaaaamlaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUaaaabUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaamlaaaabUaaaabUaaaaaaaamlbUbUfmfmfmfmfmfmfmbUbUaabUaaaaaaaaaaaaaaaaaaaaaaaaaabUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaabUbUbUbUaaaaaaaaaaaaaaaabUaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUaaaabUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaabUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaamlaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamlaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaabUbUbUbUaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaabUbUbUbUaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaabUaabUbUbUbUbUbUaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaamlaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaaaabUbUfmfmfmfmfmfmfmbUbUaaaaaaaaaaaaaaaaaaaaaaaamlaaaaaaaaaaaaaaaabUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfmfmfmfmfmfmfmbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUbUfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
+
+(1,1,6) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
+
+(1,1,7) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
+
+(1,1,8) = {"
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+fmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfmfm
+"}
