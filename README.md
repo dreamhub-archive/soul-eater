@@ -20,7 +20,7 @@ The environment opens from `FreeStartingGame.dme`, the free-to-start variant it 
 | **Contents** | 23 source files · 2 maps · 47 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/soul-eater
+https://atomixentertainment.org/soul-eater
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
